@@ -1,0 +1,90 @@
+{% extends 'base.html' %}
+
+{% block page_heading %}
+Invoices
+{% endblock %}
+
+{% block content %}
+
+<div class="welcome-row">
+  <div>
+    <h2>Invoice library</h2>
+    <p>Search, review and export your captured invoices.</p>
+  </div>
+
+  <div class="d-flex gap-2">
+    <a class="btn btn-outline-secondary" href="{% url 'export_csv' %}">
+      Export CSV
+    </a>
+
+    <a class="btn btn-primary" href="{% url 'upload_invoice' %}"> + Upload </a>
+  </div>
+</div>
+
+<div class="panel mt-3">
+  <form class="d-flex gap-2 mb-3" method="get">
+    <input
+      type="text"
+      class="form-control"
+      name="q"
+      value="{{ query }}"
+      placeholder="Search supplier or invoice number"
+    />
+
+    <button type="submit" class="btn btn-dark">Search</button>
+  </form>
+
+  <div class="table-responsive">
+    <table class="table align-middle">
+      <thead>
+        <tr>
+          <th>INVOICE NO.</th>
+          <th>SUPPLIER</th>
+          <th>GSTIN</th>
+          <th>DATE</th>
+          <th>TOTAL</th>
+          <th>STATUS</th>
+          <th>ACTION</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        {% for inv in invoices %}
+
+        <tr>
+          <td>{{ inv.invoice_number|default:"—" }}</td>
+
+          <td>{{ inv.supplier_name|default:"—" }}</td>
+
+          <td>{{ inv.supplier_gstin|default:"—" }}</td>
+
+          <td>{{ inv.invoice_date|default:"—" }}</td>
+
+          <td>₹{{ inv.total_amount|floatformat:2 }}</td>
+
+          <td>
+            <span class="pill {{ inv.status }}">
+              {{ inv.get_status_display }}
+            </span>
+          </td>
+
+          <td>
+            <a href="{% url 'invoice_detail' inv.pk %}" class="text-link">
+              Review →
+            </a>
+          </td>
+        </tr>
+
+        {% empty %}
+
+        <tr>
+          <td colspan="7" class="empty-state">No matching invoices found.</td>
+        </tr>
+
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+
+{% endblock %}

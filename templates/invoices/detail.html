@@ -1,0 +1,433 @@
+{% extends "base.html" %}
+
+{% block title %}
+Invoice Review - SmartInvoice AI
+{% endblock %}
+
+{% block page_heading %}
+Invoice Review
+{% endblock %}
+
+{% block content %}
+
+<div class="welcome-row">
+  <div>
+    <h2>Review extracted data</h2>
+    <p>Verify every field before approving this invoice.</p>
+  </div>
+
+  <span class="pill {{ invoice.status }}">
+    {{ invoice.get_status_display }}
+  </span>
+</div>
+
+<!-- VALIDATION REPORT -->
+<div class="panel mt-4">
+  <div
+    class="d-flex justify-content-between align-items-center flex-wrap gap-2"
+  >
+    <div>
+      <h5>Invoice Validation Report</h5>
+      <p class="text-muted small mb-0">
+        Automatic verification of invoice information and calculations.
+      </p>
+    </div>
+
+    {% if validation.is_valid %}
+    <span class="badge bg-success">Validation Passed</span>
+    {% else %}
+    <span class="badge bg-danger">Needs Attention</span>
+    {% endif %}
+  </div>
+
+  <hr />
+
+  <div class="row g-3 text-center">
+    <div class="col-md-4">
+      <div class="p-3 rounded bg-light">
+        <h3 class="text-success">{{ validation.checks|length }}</h3>
+        <small>Validation Checks</small>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="p-3 rounded bg-light">
+        <h3 class="text-danger">{{ validation.errors|length }}</h3>
+        <small>Errors</small>
+      </div>
+    </div>
+
+    <div class="col-md-4">
+      <div class="p-3 rounded bg-light">
+        <h3 class="text-warning">{{ validation.warnings|length }}</h3>
+        <small>Warnings</small>
+      </div>
+    </div>
+  </div>
+
+  {% if validation.errors %}
+  <div class="alert alert-danger mt-3">
+    <strong>Errors found</strong>
+    <ul class="mb-0">
+      {% for error in validation.errors %}
+      <li>{{ error }}</li>
+      {% endfor %}
+    </ul>
+  </div>
+  {% endif %} {% if validation.warnings %}
+  <div class="alert alert-warning mt-3">
+    <strong>Warnings</strong>
+    <ul class="mb-0">
+      {% for warning in validation.warnings %}
+      <li>{{ warning }}</li>
+      {% endfor %}
+    </ul>
+  </div>
+  {% endif %} {% if validation.checks %}
+  <div class="mt-3">
+    <h6>Validation Details</h6>
+
+    {% for name, status in validation.checks.items %}
+    <div class="d-flex justify-content-between border-bottom py-2">
+      <span>{{ name|title }}</span>
+      <strong>{{ status }}</strong>
+    </div>
+    {% endfor %}
+  </div>
+  {% endif %} {% if validation.is_valid %}
+  <div class="alert alert-success mt-3 mb-0">
+    Validation passed. Please verify the original invoice before approval.
+  </div>
+  {% else %}
+  <div class="alert alert-danger mt-3 mb-0">
+    Approval is blocked. Correct the errors listed above.
+  </div>
+  {% endif %}
+</div>
+
+{% if invoice.ocr_confidence is not None and invoice.ocr_confidence < 60 %}
+<div class="alert alert-warning mt-4">
+  <strong>Low OCR confidence:</strong>
+  {{ invoice.ocr_confidence|floatformat:2 }}%. Carefully verify all extracted
+  values against the original invoice.
+</div>
+{% endif %}
+
+<div class="row g-4 mt-1">
+  <!-- LEFT COLUMN -->
+  <div class="col-lg-7">
+    <div class="panel">
+      <h5 class="mb-3">Supplier & Buyer Information</h5>
+
+      <form method="post">
+        {% csrf_token %}
+
+        <div class="row g-3">
+          <div class="col-md-6">
+            <label class="form-label">Supplier name</label>
+            <input
+              type="text"
+              class="form-control"
+              name="supplier_name"
+              value="{{ invoice.supplier_name|default:'' }}"
+            />
+          </div>
+
+          <div class="col-md-6">
+            <label class="form-label">Supplier GSTIN</label>
+            <input
+              type="text"
+              class="form-control"
+              name="supplier_gstin"
+              maxlength="15"
+              value="{{ invoice.supplier_gstin|default:'' }}"
+              placeholder="Enter GSTIN"
+            />
+          </div>
+
+          <div class="col-md-6">
+            <label class="form-label">Buyer name</label>
+            <input
+              type="text"
+              class="form-control"
+              name="buyer_name"
+              value="{{ invoice.buyer_name|default:'' }}"
+            />
+          </div>
+
+          <div class="col-md-6">
+            <label class="form-label">Invoice number</label>
+            <input
+              type="text"
+              class="form-control"
+              name="invoice_number"
+              value="{{ invoice.invoice_number|default:'' }}"
+            />
+          </div>
+
+          <div class="col-md-6">
+            <label class="form-label">Invoice date</label>
+            <input
+              type="date"
+              class="form-control"
+              name="invoice_date"
+              value="{{ invoice.invoice_date|date:'Y-m-d' }}"
+            />
+          </div>
+
+          <div class="col-md-6">
+            <label class="form-label">Due date</label>
+            <input
+              type="date"
+              class="form-control"
+              name="due_date"
+              value="{{ invoice.due_date|date:'Y-m-d' }}"
+            />
+          </div>
+        </div>
+
+        <hr class="my-4" />
+
+        <h5 class="mb-3">Financial Information</h5>
+
+        <div class="row g-3">
+          <div class="col-md-6">
+            <label class="form-label">Subtotal (₹)</label>
+            <input
+              type="number"
+              step="0.01"
+              class="form-control"
+              name="subtotal"
+              value="{{ invoice.subtotal }}"
+            />
+          </div>
+
+          <div class="col-md-6">
+            <label class="form-label">Discount (₹)</label>
+            <input
+              type="number"
+              step="0.01"
+              class="form-control"
+              name="discount_amount"
+              value="{{ invoice.discount_amount }}"
+            />
+          </div>
+
+          <div class="col-md-6">
+            <label class="form-label">CGST amount (₹)</label>
+            <input
+              type="number"
+              step="0.01"
+              class="form-control"
+              name="cgst_amount"
+              value="{{ invoice.cgst_amount }}"
+            />
+          </div>
+
+          <div class="col-md-6">
+            <label class="form-label">SGST amount (₹)</label>
+            <input
+              type="number"
+              step="0.01"
+              class="form-control"
+              name="sgst_amount"
+              value="{{ invoice.sgst_amount }}"
+            />
+          </div>
+
+          <div class="col-md-6">
+            <label class="form-label">IGST amount (₹)</label>
+            <input
+              type="number"
+              step="0.01"
+              class="form-control"
+              name="igst_amount"
+              value="{{ invoice.igst_amount }}"
+            />
+          </div>
+
+          <div class="col-md-6">
+            <label class="form-label">Invoice total (₹)</label>
+            <input
+              type="number"
+              step="0.01"
+              class="form-control"
+              name="total_amount"
+              value="{{ invoice.total_amount }}"
+            />
+          </div>
+
+          <div class="col-md-6">
+            <label class="form-label">Round off (₹)</label>
+            <input
+              type="number"
+              step="0.01"
+              class="form-control"
+              name="round_off"
+              value="{{ invoice.round_off }}"
+            />
+          </div>
+
+          <div class="col-md-6">
+            <label class="form-label">Amount payable (₹)</label>
+            <input
+              type="number"
+              step="0.01"
+              class="form-control"
+              name="amount_payable"
+              value="{{ invoice.amount_payable }}"
+            />
+          </div>
+        </div>
+
+        <hr class="my-4" />
+
+        <div
+          class="d-flex justify-content-between align-items-center flex-wrap gap-3"
+        >
+          <div>
+            <small class="text-muted">Final amount payable</small>
+            <h3 class="text-primary mb-0">₹{{ invoice.amount_payable }}</h3>
+          </div>
+
+          <div class="d-flex gap-2 flex-wrap">
+            <button
+              type="submit"
+              class="btn btn-outline-primary"
+              name="save"
+              value="1"
+            >
+              Save changes
+            </button>
+
+            <button
+              type="submit"
+              class="btn btn-primary"
+              name="approve"
+              value="1"
+              {% if not validation.is_valid %}disabled{% endif %}
+            >
+              Approve invoice
+            </button>
+          </div>
+        </div>
+      </form>
+    </div>
+
+    <!-- RAW OCR TEXT -->
+    <div class="panel mt-4">
+      <h5>Raw OCR Text</h5>
+      <p class="text-muted small">
+        Original text extracted from the uploaded document.
+      </p>
+
+      <pre class="ocr-text">
+{{ invoice.raw_text|default:"No OCR text available." }}</pre
+      >
+    </div>
+  </div>
+
+  <!-- RIGHT COLUMN -->
+  <div class="col-lg-5">
+    <!-- ORIGINAL DOCUMENT -->
+    <div class="panel">
+      <h5>Original Document</h5>
+
+      {% if invoice.source_file %}
+      <img
+        src="{{ invoice.source_file.url }}"
+        class="invoice-preview"
+        alt="Uploaded invoice"
+      />
+      {% else %}
+      <p class="muted">No file attached.</p>
+      {% endif %}
+
+      <div class="mt-3 small text-muted">
+        OCR confidence: {% if invoice.ocr_confidence is not None %}
+        <strong>{{ invoice.ocr_confidence|floatformat:2 }}%</strong>
+        {% else %} Not available {% endif %}
+      </div>
+    </div>
+
+    <!-- INVOICE SUMMARY -->
+    <div class="panel mt-4">
+      <h5>Invoice Summary</h5>
+
+      <div class="d-flex justify-content-between mt-3">
+        <span>Subtotal</span>
+        <strong>₹{{ invoice.subtotal }}</strong>
+      </div>
+
+      <div class="d-flex justify-content-between mt-2">
+        <span>Discount</span>
+        <strong>₹{{ invoice.discount_amount }}</strong>
+      </div>
+
+      <div class="d-flex justify-content-between mt-2">
+        <span>CGST</span>
+        <strong>₹{{ invoice.cgst_amount }}</strong>
+      </div>
+
+      <div class="d-flex justify-content-between mt-2">
+        <span>SGST</span>
+        <strong>₹{{ invoice.sgst_amount }}</strong>
+      </div>
+
+      <div class="d-flex justify-content-between mt-2">
+        <span>IGST</span>
+        <strong>₹{{ invoice.igst_amount }}</strong>
+      </div>
+
+      <hr />
+
+      <div class="d-flex justify-content-between">
+        <span>Invoice total</span>
+        <strong>₹{{ invoice.total_amount }}</strong>
+      </div>
+
+      <div class="d-flex justify-content-between mt-2">
+        <span>Round off</span>
+        <strong>₹{{ invoice.round_off }}</strong>
+      </div>
+
+      <div class="d-flex justify-content-between mt-3">
+        <strong>Amount payable</strong>
+        <h4 class="text-primary mb-0">₹{{ invoice.amount_payable }}</h4>
+      </div>
+    </div>
+
+    <!-- LINE ITEMS -->
+    <div class="panel mt-4">
+      <h5>Invoice Line Items</h5>
+
+      <p class="small text-muted">
+        {{ invoice.items.count }} items extracted from this invoice.
+      </p>
+
+      {% for item in invoice.items.all %}
+
+      <div class="item-row">
+        <div>
+          <strong>{{ item.description }}</strong>
+
+          <small> Qty: {{ item.quantity }} · Rate: ₹{{ item.rate }} </small>
+
+          {% if item.hsn_sac %}
+          <small>HSN/SAC: {{ item.hsn_sac }}</small>
+          {% endif %} {% if item.tax_percent %}
+          <small>GST: {{ item.tax_percent }}%</small>
+          {% endif %}
+        </div>
+
+        <strong>₹{{ item.amount }}</strong>
+      </div>
+
+      {% empty %}
+      <p class="muted">No line items detected.</p>
+      {% endfor %}
+    </div>
+  </div>
+</div>
+
+{% endblock %}

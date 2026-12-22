@@ -1,0 +1,1799 @@
+[
+{
+  "model": "invoices.invoice",
+  "pk": 1,
+  "fields": {
+    "owner": 1,
+    "supplier_name": "",
+    "supplier_gstin": "",
+    "buyer_name": "",
+    "invoice_number": "",
+    "invoice_date": null,
+    "due_date": null,
+    "currency": "INR",
+    "subtotal": "0.00",
+    "scheme_amount": "0.00",
+    "discount_amount": "0.00",
+    "cgst_amount": "0.00",
+    "sgst_amount": "0.00",
+    "igst_amount": "0.00",
+    "total_amount": "0.00",
+    "round_off": "0.00",
+    "amount_payable": "0.00",
+    "raw_text": "",
+    "source_file": "invoices/2026/12/WhatsApp_Image_2026-08-11_at_4.12.25_PM.jpeg",
+    "status": "review",
+    "ocr_confidence": null,
+    "created_at": "2026-12-14T05:48:10.264Z",
+    "updated_at": "2026-12-14T09:20:05.703Z"
+  }
+},
+{
+  "model": "invoices.invoice",
+  "pk": 2,
+  "fields": {
+    "owner": 1,
+    "supplier_name": "",
+    "supplier_gstin": "",
+    "buyer_name": "",
+    "invoice_number": "",
+    "invoice_date": null,
+    "due_date": null,
+    "currency": "INR",
+    "subtotal": "0.00",
+    "scheme_amount": "0.00",
+    "discount_amount": "0.00",
+    "cgst_amount": "0.00",
+    "sgst_amount": "0.00",
+    "igst_amount": "0.00",
+    "total_amount": "0.00",
+    "round_off": "0.00",
+    "amount_payable": "0.00",
+    "raw_text": "",
+    "source_file": "invoices/2026/12/WhatsApp_Image_2026-08-11_at_4.12.29_PM.jpeg",
+    "status": "review",
+    "ocr_confidence": null,
+    "created_at": "2026-12-14T05:49:03.680Z",
+    "updated_at": "2026-12-14T05:49:28.373Z"
+  }
+},
+{
+  "model": "invoices.invoice",
+  "pk": 3,
+  "fields": {
+    "owner": 1,
+    "supplier_name": "5 mesma taw fey 9% — 1 = = \"",
+    "supplier_gstin": "",
+    "buyer_name": "",
+    "invoice_number": "",
+    "invoice_date": null,
+    "due_date": null,
+    "currency": "INR",
+    "subtotal": "0.00",
+    "scheme_amount": "0.00",
+    "discount_amount": "0.00",
+    "cgst_amount": "0.00",
+    "sgst_amount": "0.00",
+    "igst_amount": "0.00",
+    "total_amount": "382.06",
+    "round_off": "0.00",
+    "amount_payable": "0.00",
+    "raw_text": "/\n, ii\n/\n/\n/ -\n5 mesma taw fey 9% — 1 = = \"\n\" :\nPf , MAHALAXMI PHARMA DISTRIBUTORS 4 Ms. SOHARTH MED.@6EN.STORESY | GSTINVOIGEND.7029 |\n<= ' CE, PWG PS\n€ He SHOP NO.2, PUNT COMPLEX, 1971 SADASHIV PETH, NEAR CHMANYA GANPAT, PUNE30. 4 GST No : SHANO Gt eee |\n4 @; 9890205780, 7709014632 E-mall : mahalaxmipharmapune@gmallcom fe} D.L.No.: aa boat\nfue] wen] Proouct _| pack | arx.| scx [earcun” | exm| Mae] RATE | Disc] LOGUE [xcosT am] xeasTany) | |\n‘ |\nCal 300494 CLOP-6G CREAM 30 GR TAGZ0394 14/27 $44.57 3.81 3.8 i : 5 5\nCIH 3004906d CUP LAR) MG iG TAB SSPOBES 16/28 wh 35 39.39 h Zeb 7\nCIA 300444 HE TOLAR AM 25 if Tak ATSOACKA OB/27 | A285 7§.48 4 : : 7\nIPH 30049069 CUTISOFT LOTION 50 AL UL? 10/27 | 26%..90 217.82 247.82 i h 2.\n|\nFor MAHALAXM! PHARMA =| NOTE: yicogtar ol 20 MG 441 / SIGNOFLAM S44 369.42 |\n.. DISTRIBUTORS ee ee care Si sian re ae ‘J\n: aah S33 am ay Be\nGash Diee . LB? |\niui TO PAY: 382.06\n' “se = — * De ee ee ee Co a_i ae a ee de ee ee Se ate — 4\n7 OD, ae Ba ae TotProd:4 TotQty:8 |TOTALAMT: 610.70 i\nWords |S X HUNDRED ELEVEN __|SCHAMT : 0.00 iy aleanialilias",
+    "source_file": "invoices/2026/12/WhatsApp_Image_2026-08-11_at_4.12.29_PM_2.jpeg",
+    "status": "review",
+    "ocr_confidence": 43.71,
+    "created_at": "2026-12-14T06:34:57.268Z",
+    "updated_at": "2026-12-14T06:35:19.889Z"
+  }
+},
+{
+  "model": "invoices.invoice",
+  "pk": 4,
+  "fields": {
+    "owner": 1,
+    "supplier_name": "5 mesma taw fey 9% — 1 = = \"",
+    "supplier_gstin": "",
+    "buyer_name": "",
+    "invoice_number": "",
+    "invoice_date": null,
+    "due_date": null,
+    "currency": "INR",
+    "subtotal": "0.00",
+    "scheme_amount": "0.00",
+    "discount_amount": "0.00",
+    "cgst_amount": "0.00",
+    "sgst_amount": "0.00",
+    "igst_amount": "0.00",
+    "total_amount": "382.06",
+    "round_off": "0.00",
+    "amount_payable": "0.00",
+    "raw_text": "/\n, ii\n/\n/\n/ -\n5 mesma taw fey 9% — 1 = = \"\n\" :\nPf , MAHALAXMI PHARMA DISTRIBUTORS 4 Ms. SOHARTH MED.@6EN.STORESY | GSTINVOIGEND.7029 |\n<= ' CE, PWG PS\n€ He SHOP NO.2, PUNT COMPLEX, 1971 SADASHIV PETH, NEAR CHMANYA GANPAT, PUNE30. 4 GST No : SHANO Gt eee |\n4 @; 9890205780, 7709014632 E-mall : mahalaxmipharmapune@gmallcom fe} D.L.No.: aa boat\nfue] wen] Proouct _| pack | arx.| scx [earcun” | exm| Mae] RATE | Disc] LOGUE [xcosT am] xeasTany) | |\n‘ |\nCal 300494 CLOP-6G CREAM 30 GR TAGZ0394 14/27 $44.57 3.81 3.8 i : 5 5\nCIH 3004906d CUP LAR) MG iG TAB SSPOBES 16/28 wh 35 39.39 h Zeb 7\nCIA 300444 HE TOLAR AM 25 if Tak ATSOACKA OB/27 | A285 7§.48 4 : : 7\nIPH 30049069 CUTISOFT LOTION 50 AL UL? 10/27 | 26%..90 217.82 247.82 i h 2.\n|\nFor MAHALAXM! PHARMA =| NOTE: yicogtar ol 20 MG 441 / SIGNOFLAM S44 369.42 |\n.. DISTRIBUTORS ee ee care Si sian re ae ‘J\n: aah S33 am ay Be\nGash Diee . LB? |\niui TO PAY: 382.06\n' “se = — * De ee ee ee Co a_i ae a ee de ee ee Se ate — 4\n7 OD, ae Ba ae TotProd:4 TotQty:8 |TOTALAMT: 610.70 i\nWords |S X HUNDRED ELEVEN __|SCHAMT : 0.00 iy aleanialilias",
+    "source_file": "invoices/2026/12/WhatsApp_Image_2026-08-11_at_4_6J7f4Hc.12.29_PM_2.jpeg",
+    "status": "review",
+    "ocr_confidence": 43.71,
+    "created_at": "2026-12-14T06:39:21.745Z",
+    "updated_at": "2026-12-14T06:39:44.287Z"
+  }
+},
+{
+  "model": "invoices.invoice",
+  "pk": 5,
+  "fields": {
+    "owner": 1,
+    "supplier_name": "",
+    "supplier_gstin": "",
+    "buyer_name": "",
+    "invoice_number": "NA/106357**",
+    "invoice_date": "2026-06-01",
+    "due_date": null,
+    "currency": "INR",
+    "subtotal": "0.00",
+    "scheme_amount": "0.00",
+    "discount_amount": "0.00",
+    "cgst_amount": "0.00",
+    "sgst_amount": "0.00",
+    "igst_amount": "0.00",
+    "total_amount": "0.00",
+    "round_off": "0.00",
+    "amount_payable": "0.00",
+    "raw_text": "463533 ¢ p ‘\naaaesaQ\n$o=<~JZsc 2. wn . .\n»>o3°o2?\n23228 O\\\ncr w ¢\n\\2szaeaa ; GST TAX INVOICE DHANANJAY (6\n\\ “3S393% oO Oe TeI|Invoice No : NA/106357** SAMARTH MEDICAL & GEN STORES\n»\\ S40ks Z| Fp ageries goer eee [Date : 01/06/2026 [ MON] | sHOP NO.01,SANTOSHNAGAR. ANJALI NAGAR \\\n2. eX) - js} SKE eee AI | PCode 26437 KATRAJ PUNE - 411046 MAHARASHTRA - 27 |\n: Ge PHONE : 9156341779,\n“ae 74886259 E-Mall : nitinagencypune@gmal com DL NO : 20-423262, 21-423263, (CA) NA/106357\"\nsilt, Ma.2208 362838 21B 362840 GST IN : 27AACFN3926C1ZK P.O.: Reprint - 4\nPy a $24 38\n7 Yl 43 poo? gD ATARAX SR 50MG 15 TABS v2502528. |11/27| 238.12] 181.42 362.84\n| 202524 poms! =. TELMIKIND AMH 10 TABS c9szo02 |o1ze| 118-53) 90.31 90.32\nPr? J26 721069099 2 URIKIND KM SACHET 5 GM 4AA1Z003 01/28 37.00 28.19 56.38\nBY [Lis powmn) = 3 TRANCODOL DT 5MG 10 TABS v2600004 | 12/27 38.08} 29.01 87.03\n, © !\n\\\n/ ao\nreat initt eae ce Sp re) reese re\n' PE LAY EAE Ga SY ww ne ae\n' 406357 D, J, L, ( Bills )\n‘TaPay In Words : SIX HUNDRED ELEVEN ONLY. TotProd:4 Totaty:8 |TOTALAMT: 610.70\n. APG LIFESCIENCES AVAILABLE SCHAMT : 0.00\nFo} NITIN AGENCY [AMOUNT [SCHAMT|DISCAMT[ TAXABLE | GCESS _|CGST|CGST AMT|SGST CDAMT =: 14.92\n596.56 14.92 $81.64 2.5%] 14.53) 2.58] 14.53 610.70 GSTAMT 29.06\nW) p CNIDNAmt : 0.00\nSOIT ea EES) Biot |ROUNMOH 30\nCe poetane Sanat p596-56/ 0.00] 1a.92fser.647 0.00] | | 34-53] 610.70 | TO PAY 2 611\nme Tn ee\no 7 rerv.parance © Subject to PUNE Jurisdictlon(€ & O. E.) Software by : Dava Infotech Pvt Ltd 020-24459994/244236 y/",
+    "source_file": "invoices/2026/12/WhatsApp_Image_2026-08-11_at_4.12.29_PM_1.jpeg",
+    "status": "review",
+    "ocr_confidence": 57.25,
+    "created_at": "2026-12-14T06:44:18.002Z",
+    "updated_at": "2026-12-14T06:45:34.944Z"
+  }
+},
+{
+  "model": "invoices.invoice",
+  "pk": 6,
+  "fields": {
+    "owner": 1,
+    "supplier_name": "ARJAS MEDICAL DISTRIBUTORS",
+    "supplier_gstin": "",
+    "buyer_name": "",
+    "invoice_number": "CSB 67973",
+    "invoice_date": "2026-06-01",
+    "due_date": null,
+    "currency": "INR",
+    "subtotal": "156.95",
+    "scheme_amount": "0.00",
+    "discount_amount": "0.00",
+    "cgst_amount": "3.81",
+    "sgst_amount": "3.81",
+    "igst_amount": "0.00",
+    "total_amount": "160.00",
+    "round_off": "0.00",
+    "amount_payable": "0.00",
+    "raw_text": "> y . vA el . r\nTO ) yf 4\n> oN a TAX INVOICE - 2c\n/Bramhan Mangal Karyalaya, Pune - 411030.) Date 67973 KA ,N K DOBA MANDIR\nNY ee 01/06/2026\n“EW 2 % Gbstiatoree@oriied | 09:32:18\n<«. BX email : arjasdistri a il.cam °32:\n‘) Bs meal to order : 8237098745. 8087777702 DHANU MHPZ2-423262\n® A\\*. m) 6483045053, 8668329775\n. *% % \\ © Customer care/Delivery status No.: 82377 65765 Prev.Bal.: .NULL.\na ; 7| 10CAP| 7 CELEBREX 200MG MROE73 00 30049069 156.95\nA\nSe >\ncost REGALIZ DERMA PRODUCTS AVAIL. says 456.95 |\necient 25% 3.806 20% 0.000 9.0% 000 CN Amt 0.00 471\n2.5 % 3.806 20% 0.000 90% 0.000 Gross Amoun a\nCSB _itess: 76 bee\n| 0.00 ies oe 0.006 0:00 0-000 0.000 Add 16( -0C\n| OSs | 0.00 NET AMOUNT: |e\ngo ao\" Removed By aa Checking Time Delivered By . re ;\n, a",
+    "source_file": "invoices/2026/12/WhatsApp_Image_2026-08-11_at_4.12.28_PM.jpeg",
+    "status": "approved",
+    "ocr_confidence": 58.96,
+    "created_at": "2026-12-14T07:01:38.765Z",
+    "updated_at": "2026-12-14T07:06:36.834Z"
+  }
+},
+{
+  "model": "invoices.invoice",
+  "pk": 8,
+  "fields": {
+    "owner": 1,
+    "supplier_name": "NEW MAHALAXMI AGENCY",
+    "supplier_gstin": "",
+    "buyer_name": "",
+    "invoice_number": "S/64229",
+    "invoice_date": "2026-06-01",
+    "due_date": "2026-07-01",
+    "currency": "INR",
+    "subtotal": "307.36",
+    "scheme_amount": "0.00",
+    "discount_amount": "0.00",
+    "cgst_amount": "7.68",
+    "sgst_amount": "7.68",
+    "igst_amount": "0.00",
+    "total_amount": "322.72",
+    "round_off": "0.00",
+    "amount_payable": "0.00",
+    "raw_text": "ts Bo AXM| AGENCY S AMARTH MEDICAL & GEN STORES T \\=\nBer 417920 MAHARASHTRA 7F ps con ~ 411046. MAHARASHTRA - 27 ; \"sale :\nsv45152, 9970956232,7620430251 GSTIN PAN. rae No Brest\no naiairragency % 16g gmail oom . « ; nv Date : OV\n+ FSSAI © 11519025000065 es : 20. MI4-PZ2-425969 21-MH-PZ2-423263, Due Date < 01/07/2026 [MON }\np? 3 aa MiH-PZL-SI3i41 SMan 180 - OHANANJAY 01:15 [ALL] hy eWay No: Cc ASH : )\nBEPL!-31si4 PLACE OF SUPPLY : MAHARASHTIRA - 27 Tax is Payable On Reverse Charge:No __ z\nMFG PACK PRODUCTDESCRIPTION OMRP QTY FREE BATCH EXP. DIS% GST% MRP. RATE AMOUNT\nBT 14GM 8-TEX OINTMENT B007C25 09/28 0.0 5.0 28.00 20.46 61.38\nsexp MU 5SOML LOOKMANEHAYAT TEL TA 466 1278 - 2:Geesco- SS ra\nSAP 24ML SAPAT LOTION BIG 04 CPL25110 11/28 1? Fa 79.00 55.56 » 55.56\n{OM SAPATMALAM — ZA, ASM2Z528 11/28 0 $3 33.06 £5.19 78.57 4\nif RINGOZONE OINTMENT e 4 3882 12728 2:0 5.9 32.50 39.06 60.12 fn)\nrc |\n° ‘\n' OS AMT : 223.00\nPICKUP FROM STORE | sed\nCESS CGST CGSTAMTSGST SGST AMT TOTAL AMT ‘\nBANK : JANATA SAHAKARI BANK LTD. A/C NO. : 014230100003462AMOUNT  SCHAMT DISCAMT TAXABLE G ian: 3 ‘a ae\nwea LURET NUNDRED VEN TY- THREE ONLY ee ahaa ee 307.36 0.00 7.68 7.68 322-a\n(eat nate pestentns hss sig annus & cuivect an ; : BIR) On Ro Total Amt: 322.72\nry Gate sepeeserts tne pice achually changed & that ae For HR BAMAL ARS AGERLY 5 Tees sul Cust Ref ADILS Amt : F 0 Or\nSv Re Anthems commcesatne Grecty Of WIEECy HORN the tuyer F Se 2S DN Ret ; wa ss ia\nMegha 1 10-524 FESO! otal Prod § ToalQTY 10 RoundOlf :\nORIN Fon nen adit TOPAY 3 323.00 —\nAl FO KEQWHIENT Chied fly cha By ¢ ne ory Ba aAsat ee par —_ a\n: Anyaueacden /complainns eal for inecdiatle Sonniors SOLS 383a 14. 5 _—",
+    "source_file": "invoices/2026/12/WhatsApp_Image_2026-08-11_at_4_9Q1Ahvz.12.25_PM.jpeg",
+    "status": "review",
+    "ocr_confidence": 51.77,
+    "created_at": "2026-12-14T07:18:01.832Z",
+    "updated_at": "2026-12-14T07:19:40.162Z"
+  }
+},
+{
+  "model": "invoices.invoice",
+  "pk": 9,
+  "fields": {
+    "owner": 1,
+    "supplier_name": "SAMARTH MED.& GEN STORES",
+    "supplier_gstin": "",
+    "buyer_name": "BAJAJ PHARMA",
+    "invoice_number": "BJ/61126",
+    "invoice_date": "2026-06-01",
+    "due_date": "2026-06-08",
+    "currency": "INR",
+    "subtotal": "496.56",
+    "scheme_amount": "0.00",
+    "discount_amount": "63.52",
+    "cgst_amount": "12.41",
+    "sgst_amount": "12.41",
+    "igst_amount": "0.00",
+    "total_amount": "521.38",
+    "round_off": "-0.38",
+    "amount_payable": "521.00",
+    "raw_text": "4 SHOP NO.1,GR nk Kon GEN STORES | TAX INVOICE .\nat SHOP NO.1 & PART OF SHOP 2 SANTOSH NAGAR ANJALI fe tbs rad 0 PC 8294\n_ KATRAJ, PUNE - 411048, Oe — y\naa PUNE - eee MAHARASHTRA - 27 BH : 0156341779 InvNo : BJ/61126\n182087 ST: PAN: ;\n‘ Inv Dt =: 01/06/2026 (MON)\n; 9@gma.l com OL : 20-423262,\n31969 FSSAL Dee 21429263, Due Dt : 08/06/2026 CR\n42122 FSSAI: 11519035000944 SMAN : 80 - OHANANJAY [ALL] eWay :\n+219-331428 POS : MAHARASHTRA - 27 “Tax 1s Payable On Reverse Charge : No ‘\nMFG PACK PRODUCT DESCRIPTION _ QTY FREE BATCH “EXP. DIS% GST% MRP. RATE | AMOUNT |\n2 GLE 10GM CANDID-B CREAM [SMALL] 1:11.83 “49251535 = 11/27\" «0.0 «5.0° 129.37\" (98:57, 98.87,\n2 IPA 1X10 RAMCOR 2.5 MG CAP 1.3.03  -CRxOG2Z600IAS 01/28 0.0 5.0 49.77 37.92, 37.92)\nv6 “HE 30GM_ PILEX FORTE OINT 1:13.71 442600122 01729 0.0 5.0 150.00 114.28, 114.28:\nx7 MEP 1X30 CALCIFIT 250 MG 1 22.18 4Aaz507 07/27 0.0 5.0 126.56 96.43: 96.43,\nxi 'PA 1810 ZERODOL-SP TAB 212.77 ENDO726106BH 05/28 0.0 5.0 139.69 106.44! 212.88| .\n| :\n| 4\n/.\n\\ -\n| MS\n| cv\n' e\nSPECIAL SCHEME PRODUCTS NO EXPIRY-NO BREKAGE-NO RETURN SO 2, fOSAMT: = 1203.68) g\nFer COMHBNORA BANK AC.NO:9623040478 , AMOUNT | SCHAMT[DISCAMT| TAXABLE | GCESS |CGST.CGST AMTSGST SGST AMT, TOTAL AMT 3\nKKBK0001775 560.08 63.52 0.00 496.56 0.00' 2.58 12.41 2.58 912.41: 521.9%) ©\nFIVE HUNDRED TWENTY-ONE ONLY. + eR Bet eH BO * 456.56\" o0c* - par - bar --\nose 560.08: . . . . . iT.\n. —~-he . . : .. . . . . -_ —— q\npare ee en ge ar cara os \" For mien t fete CN Rot TotalAmt : 521 .3&\nsoeeeasp nnn me ere N SEAEERES | ON Rel ADILS Amt: 0.¢\nORIGHAL FoR neopesy N Betas ToulProd & Tom QTY: 6 RoundOff : -.\nmet eupGet Sepeiey _ -_ —- ~- . . me . 2\n© PUNE Jervedcnen, op Medica A Tovero Product. (+93. @7S0000658 / 4322704445) :\nPete ts ee — ss - ee",
+    "source_file": "invoices/2026/12/WhatsApp_Image_2026-08-11_at_4.12.25_PM_1.jpeg",
+    "status": "review",
+    "ocr_confidence": 55.58,
+    "created_at": "2026-12-14T08:37:21.357Z",
+    "updated_at": "2026-12-14T08:39:32.177Z"
+  }
+},
+{
+  "model": "invoices.invoice",
+  "pk": 10,
+  "fields": {
+    "owner": 1,
+    "supplier_name": "SAMARTH MEDICAL & GENERAL STORES",
+    "supplier_gstin": "",
+    "buyer_name": "",
+    "invoice_number": "S/63910",
+    "invoice_date": "2026-06-01",
+    "due_date": "2026-07-01",
+    "currency": "INR",
+    "subtotal": "211.98",
+    "scheme_amount": "0.00",
+    "discount_amount": "4.33",
+    "cgst_amount": "5.30",
+    "sgst_amount": "5.30",
+    "igst_amount": "0.00",
+    "total_amount": "222.58",
+    "round_off": "0.42",
+    "amount_payable": "223.00",
+    "raw_text": "i Ps . am\n3 = : . ee newer ee 8 Cer eer See ae eee es af ad i we ™\n=a ; IAGCIVLCY P NO 01 c = IAA INVU\nx bs 4 nasa Soe . GR FLOOR KOKATE BUILD . S. NO 56, PCode : 13732\nsea KATRAJ, PUNE - 411046. MAHARASHTRA - 27 mm -SiR201n\na RUNE - 411030. MAHARASHTRA - 27 PHONE . 9623421675,9623421675 Invoice No: S/63910\n= 8,24445152, 9970956232,7620430251 GSTIN : PAN: pe ‘Inv Date : 01/06/2026 | MON } wh\n= al FP 48 oo a ee DLNO : 20-MH-PZ2-423262, 21-MH-PZ2-423263. l Due Date : 01/07/2026 |\n<a PMBS45E 1 SSAI ; 1151903500003 FSSAI eWay No : CASH {\nni #-PZ1-313139,200-MH-PZ1-313141 SMan : 180 - DHANANJAY 01:15 [ALL ‘Seiad ——\nBH-PZ1-313140 ___| DMan ; DHANANJAY 01:15 \" _[Taxis Payatie On Revers Charge: No\n— MFG PACK PRODUCTDESCRIPTION OMRP| QTY | FREE |BATCH Exp, |DS% [Sere BAP. | Rs\nRAJ 170ML |HEMPUSHPASYRUP | -—e 08/28 | Bo 216.31; 216.31\n) |\n| |\n: : i\n| : | ) | | .\n: ; ; | :\n. | |\nne & ie, | |\n| ~,y | ae :\npt \\, S | | ; | ¥\n| . | )\n: SS SS ae __/________|___._—__ =| TAXABLE | GCE! TAMTSGST|SGSTAMT TOTALAMT |\noy SERA 9000346AMOUNT | SCHAMT|DISCAMT| TAXABLE GCESS east cesT Aso :\n———— 9,00) 0.00] 0.00 0.00 0.00] 0.08 0.00) 0.08 a By,\n: : | 216.31; 0.00] 4.33 211.98 0.00| 2.5% 5-30 2.58 a a.\nen Je eee 0.00 0.00) 0.00 0.00 0.00) 6.0% “nels Of 0.00 0.0¢ c\nWARRANTY UWve hereby certity that mentioned inthis vice wire 00 0.00 0.00 0.00) 0.00] 9.0% 0.00| 9. -00} aan\nsen nt ws in BABES 0.00 3H 0.00} 0.00) _—0,.00j14.0% 0.00\\14.0% ees oa\nToPay in Words : TWO HUNDRED TWENTY-THREE ONLY. | ______ 9.00) 74.33 211.98 0.00 5.30 __ 3:9 ae\nCartes tat a paricaiars given above are true & comect and a 0 SEARLE] CN Ret: lapel : a\ngrwnemt macated represents the priceactualty charged & that there 0 inh Ie ON Ref: :\neee eee sataans eaeeteneton Sensty of Sete Sy Ope So eee EPC RSS Total Prod: 1 Total QTY: 1 Round Off : igs\nArte [08-5134] Se hss ' TO PAY “\nTRIPLICATE FOR SUPPLIER Chk By Pd By | Competent Signatory 00000 ___BEBRE STRESS NO nr",
+    "source_file": "invoices/2026/12/invoice.jpg.jpeg",
+    "status": "review",
+    "ocr_confidence": 51.35,
+    "created_at": "2026-12-14T08:49:45.097Z",
+    "updated_at": "2026-12-14T08:52:12.202Z"
+  }
+},
+{
+  "model": "invoices.invoice",
+  "pk": 12,
+  "fields": {
+    "owner": 1,
+    "supplier_name": "",
+    "supplier_gstin": "",
+    "buyer_name": "",
+    "invoice_number": "",
+    "invoice_date": null,
+    "due_date": null,
+    "currency": "INR",
+    "subtotal": "0.00",
+    "scheme_amount": "0.00",
+    "discount_amount": "0.00",
+    "cgst_amount": "0.00",
+    "sgst_amount": "0.00",
+    "igst_amount": "0.00",
+    "total_amount": "0.00",
+    "round_off": "0.00",
+    "amount_payable": "0.00",
+    "raw_text": ". J.\nf >\na Boas cosmetics | SAMARTH MEDICAL & an stones g TAX pevoce ..\nGANGA SAGAR APARTMENT, |KATRAJ  / COOR KOKATE GUD . 8. MO 66, PC : 13732 mil Mt\nKATRAJ, PUNE - 411046, ¥ =,\n~ PUNE - 411030 MAHARASHTRA - 27! py. 9623421678 iw Mo : NMC/36861 ,\nhy 9175537397 , 9284829026 OST: PAN: : 0106/2028 (MON)\n25556 avi mA Due OX : 00082028, CA | |\n[N8555G1Z1 PAN: AAVENSSSSG =| Fssai: : |\nV8 5228 eWay : SMAN : DHANANJAY 01:15\nei F405. 2° B-540911 POS | MAHARASHTRA - 27\nFrroouct oescripTion sur | pack | Gry] prez] mrp. | RATE [earcHno [exp cosriposrd amour _|\nFy BABY SHAMPOO frwe 100m [af [106.00] 77.79) ozne| 2.5| 2.5| 77.70)\ni HM FACE WASH NEEM Hwe|som. [af [90.00] 64.28] so28| 9.0] 9.0[ 64.20).\n|\n\"\nPLUM, PILGRIM, DOT & KEY, FIX OERMA ALL RANGE AVAILABLE __ OS AMT : 267 . 0\nSANK: JANATA SAHAKARG BANK AVC NO : 014220100009813| AMOUNT | SCHAMT[DIBC AMT| TAXABLE | GcESS {CGE CGST AMTSGST[SGST AMY TOTAL AMT |\nFOC : J8BP0888014 BRANCH : TILAK ROAD 77.70 c.00 0.06 TVG 0.00] 2.5 1.94] 2.5% 1.94\n64.28 0.00 0.00 64.28 0.00] 9.0 5.79] 9.9 5.79\nVive hereby cortfy thet goods menhoned # Gus swoice w/are\nToPay in Words : ONE HUNORED FIFTY-SEVEN ONLY. :\nSEC\nContes thet he paracaters given shove are rue & Correct and = CN Ref ; Amt : - 44\noneet wicated “or NEW MAHALAXMI COSMETICS ; °\nsm esamen eooeane Oncaea ie eto On Ret ADILS Amt : 0.0\n‘2 [15:5215] Total Prod: 2 Toul QTY: 2 Round Of =: “.\nTRIPLICATE FOR SUPPLIER _Chkd E Pctad By | comestees shensten TO PAY 157.00\n—_ . v “t) aan eo. . ‘-_ b .\nee” | —_ _",
+    "source_file": "invoices/2026/12/WhatsApp_Image_2026-08-11_at_4.12.27_PM.jpeg",
+    "status": "review",
+    "ocr_confidence": 55.94,
+    "created_at": "2026-12-14T09:33:44.564Z",
+    "updated_at": "2026-12-14T09:34:05.398Z"
+  }
+},
+{
+  "model": "invoices.invoice",
+  "pk": 13,
+  "fields": {
+    "owner": 1,
+    "supplier_name": "SAMARTH MEDICAL & GEN STORES",
+    "supplier_gstin": "",
+    "buyer_name": "C. T. DISTRIBUTORS",
+    "invoice_number": "CA/2627/69746",
+    "invoice_date": "2024-06-01",
+    "due_date": null,
+    "currency": "INR",
+    "subtotal": "461.06",
+    "scheme_amount": "0.00",
+    "discount_amount": "7.74",
+    "cgst_amount": "11.52",
+    "sgst_amount": "11.52",
+    "igst_amount": "0.00",
+    "total_amount": "484.11",
+    "round_off": "-0.11",
+    "amount_payable": "484.00",
+    "raw_text": "qiztsé Me\neekiscs sie e|\n3 ss 2293389\n- — Zz g eos :\nv7 = F\n3 5 5 s 3 Z 335 t } ° i\n$2 <3 33 i\ni ee 2 3 Zo, 3o% az :\n= 28% bret ec | =o DHANU (BIBEWAD!) COUNTER 1\n53% \\ tes LEE ZC. T. DISTRIBUTORS SAMARTH MEDICAL & GEN STORES GST TAX INVOICE\n2 \" oe Fer; fice No. 1, Shop No. 2, 858, 859, Sadashiv Peth, /NR.KHANDOBA MANDIR,SANT OSH TT ae\nS a4 S Sake Near Dayan Prabodhini School, Audumbar Building, Pune-30./PH:, Inv.No. :\nSE 3 ¢ Z | 5 A > Eemail ; c.t.distributorsa@gmail.com (© ; 8888800332 ST: FSSAI: InvDt : 01/06/26 CASH\nSo 3 > Ga Tel. : 29517178 / 24464721/ 24464722/ 24464723 DL: MH-PZ-2-423262,423263\n$e Mob. No. : 9011067587 / 8605017677 / 7722038080 DelyBoy:\nZe 523081000123 GST : 27AACFCB124D12T :\nier Nae IB - 178469, 218-178470 PAN : AACFCB124D MAN: DHANU (BIBEWAD]I)\nis\n. ee oo Ai , 70049099 ICO ZAPORIL 100 MG TAB 96.0010 TAB | 3¢~ 726-046 12/28 90.00 72.00 216.00\n= a [2 30049099 Mic TRIPRIDE 2 MG TAB 353.9215 TAB | 1 { PKS0013 10/28 331.80 252.80 252.80\n|\ni¢ ;\n/\n| |\n° |\nNOTE: ,\n| IRNNO:\n/ AMOUNT |SCH AMT TAXABLE | GCEss |cGST|CGsT AMT|SGST|SGST AMT] TOTAL AMT\n00 | 990 | 00 | om | be | ono & | cool om\n468,80 0.00 | 7.73 | 461.06 11.52 25% | 1152 | 484.1 .\n___0.00 0.00 0.00 | 0.00 § % 0.00 @% _0.00 | ___ 0.00 |\nSer: SHITAL 0.00 acer 0.00 | 0.00 9% 0.00 9% | 0.00 0.00 |\nTotal Item 2 468.80 0.00 461.06 ' fe\nTRI. 3 : ; rs\nTotal arr iS ON For C. T. DISTRIBUTORS | CN Ref - Total Amt ; 484.00 ren\nA\"); AD/LS Amt : ia ar\ne} % ~ i\n“) ay Cash Disc: 7.74 Round off : / PS iam\n= Chekd By Pckd By YNeE- TA DAY. ya > oS",
+    "source_file": "invoices/2026/12/WhatsApp_Image_2026-08-11_at_4_WNQfEwt.12.29_PM.jpeg",
+    "status": "review",
+    "ocr_confidence": 55.99,
+    "created_at": "2026-12-14T09:37:55.624Z",
+    "updated_at": "2026-12-14T09:39:50.146Z"
+  }
+},
+{
+  "model": "invoices.invoice",
+  "pk": 14,
+  "fields": {
+    "owner": 1,
+    "supplier_name": "",
+    "supplier_gstin": "",
+    "buyer_name": "",
+    "invoice_number": "",
+    "invoice_date": null,
+    "due_date": null,
+    "currency": "INR",
+    "subtotal": "0.00",
+    "scheme_amount": "0.00",
+    "discount_amount": "0.00",
+    "cgst_amount": "0.00",
+    "sgst_amount": "0.00",
+    "igst_amount": "0.00",
+    "total_amount": "0.00",
+    "round_off": "0.00",
+    "amount_payable": "0.00",
+    "raw_text": "/\n, ii\n/\n/\n/ -\n5 mesma taw fey 9% — 1 = = \"\n\" :\nPf , MAHALAXMI PHARMA DISTRIBUTORS 4 Ms. SOHARTH MED.@6EN.STORESY | GSTINVOIGEND.7029 |\n<= ' CE, PWG PS\n€ He SHOP NO.2, PUNT COMPLEX, 1971 SADASHIV PETH, NEAR CHMANYA GANPAT, PUNE30. 4 GST No : SHANO Gt eee |\n4 @; 9890205780, 7709014632 E-mall : mahalaxmipharmapune@gmallcom fe} D.L.No.: aa boat\nfue] wen] Proouct _| pack | arx.| scx [earcun” | exm| Mae] RATE | Disc] LOGUE [xcosT am] xeasTany) | |\n‘ |\nCal 300494 CLOP-6G CREAM 30 GR TAGZ0394 14/27 $44.57 3.81 3.8 i : 5 5\nCIH 3004906d CUP LAR) MG iG TAB SSPOBES 16/28 wh 35 39.39 h Zeb 7\nCIA 300444 HE TOLAR AM 25 if Tak ATSOACKA OB/27 | A285 7§.48 4 : : 7\nIPH 30049069 CUTISOFT LOTION 50 AL UL? 10/27 | 26%..90 217.82 247.82 i h 2.\n|\nFor MAHALAXM! PHARMA =| NOTE: yicogtar ol 20 MG 441 / SIGNOFLAM S44 369.42 |\n.. DISTRIBUTORS ee ee care Si sian re ae ‘J\n: aah S33 am ay Be\nGash Diee . LB? |\niui TO PAY: 382.06\n' “se = — * De ee ee ee Co a_i ae a ee de ee ee Se ate — 4\n7 OD, ae Ba ae TotProd:4 TotQty:8 |TOTALAMT: 610.70 i\nWords |S X HUNDRED ELEVEN __|SCHAMT : 0.00 iy aleanialilias",
+    "source_file": "invoices/2026/12/WhatsApp_Image_2026-08-11_at_4_fHkqyve.12.29_PM_2.jpeg",
+    "status": "review",
+    "ocr_confidence": 43.71,
+    "created_at": "2026-12-14T10:13:53.767Z",
+    "updated_at": "2026-12-14T10:23:40.474Z"
+  }
+},
+{
+  "model": "invoices.invoice",
+  "pk": 15,
+  "fields": {
+    "owner": 1,
+    "supplier_name": "MAHALAXMI PHARMA DISTRIBUTORS",
+    "supplier_gstin": "",
+    "buyer_name": "SAMARTH MED. & GEN. STORES*",
+    "invoice_number": "7029",
+    "invoice_date": "2024-06-01",
+    "due_date": null,
+    "currency": "INR",
+    "subtotal": "369.42",
+    "scheme_amount": "0.00",
+    "discount_amount": "5.54",
+    "cgst_amount": "0.00",
+    "sgst_amount": "0.00",
+    "igst_amount": "0.00",
+    "total_amount": "382.07",
+    "round_off": "-0.07",
+    "amount_payable": "382.00",
+    "raw_text": "/\n, ii\n/\n/\n/ -\n5 mesma taw fey 9% — 1 = = \"\n\" :\nPf , MAHALAXMI PHARMA DISTRIBUTORS 4 Ms. SOHARTH MED.@6EN.STORESY | GSTINVOIGEND.7029 |\n<= ' CE, PWG PS\n€ He SHOP NO.2, PUNT COMPLEX, 1971 SADASHIV PETH, NEAR CHMANYA GANPAT, PUNE30. 4 GST No : SHANO Gt eee |\n4 @; 9890205780, 7709014632 E-mall : mahalaxmipharmapune@gmallcom fe} D.L.No.: aa boat\nfue] wen] Proouct _| pack | arx.| scx [earcun” | exm| Mae] RATE | Disc] LOGUE [xcosT am] xeasTany) | |\n‘ |\nCal 300494 CLOP-6G CREAM 30 GR TAGZ0394 14/27 $44.57 3.81 3.8 i : 5 5\nCIH 3004906d CUP LAR) MG iG TAB SSPOBES 16/28 wh 35 39.39 h Zeb 7\nCIA 300444 HE TOLAR AM 25 if Tak ATSOACKA OB/27 | A285 7§.48 4 : : 7\nIPH 30049069 CUTISOFT LOTION 50 AL UL? 10/27 | 26%..90 217.82 247.82 i h 2.\n|\nFor MAHALAXM! PHARMA =| NOTE: yicogtar ol 20 MG 441 / SIGNOFLAM S44 369.42 |\n.. DISTRIBUTORS ee ee care Si sian re ae ‘J\n: aah S33 am ay Be\nGash Diee . LB? |\niui TO PAY: 382.06\n' “se = — * De ee ee ee Co a_i ae a ee de ee ee Se ate — 4\n7 OD, ae Ba ae TotProd:4 TotQty:8 |TOTALAMT: 610.70 i\nWords |S X HUNDRED ELEVEN __|SCHAMT : 0.00 iy aleanialilias",
+    "source_file": "invoices/2026/12/WhatsApp_Image_2026-08-11_at_4_f5e0LXX.12.29_PM_2.jpeg",
+    "status": "review",
+    "ocr_confidence": 43.71,
+    "created_at": "2026-12-14T10:23:55.842Z",
+    "updated_at": "2026-12-14T10:27:41.398Z"
+  }
+},
+{
+  "model": "invoices.invoice",
+  "pk": 16,
+  "fields": {
+    "owner": 1,
+    "supplier_name": "SAMARTH MEDICAL & GEN STORES",
+    "supplier_gstin": "",
+    "buyer_name": "MAHALAXMI COSMETICS",
+    "invoice_number": "NMC/38851",
+    "invoice_date": "2026-06-01",
+    "due_date": "2026-06-08",
+    "currency": "INR",
+    "subtotal": "141.98",
+    "scheme_amount": "0.00",
+    "discount_amount": "0.00",
+    "cgst_amount": "7.73",
+    "sgst_amount": "7.73",
+    "igst_amount": "0.00",
+    "total_amount": "157.44",
+    "round_off": "-0.44",
+    "amount_payable": "157.00",
+    "raw_text": ". J.\nf >\na Boas cosmetics | SAMARTH MEDICAL & an stones g TAX pevoce ..\nGANGA SAGAR APARTMENT, |KATRAJ  / COOR KOKATE GUD . 8. MO 66, PC : 13732 mil Mt\nKATRAJ, PUNE - 411046, ¥ =,\n~ PUNE - 411030 MAHARASHTRA - 27! py. 9623421678 iw Mo : NMC/36861 ,\nhy 9175537397 , 9284829026 OST: PAN: : 0106/2028 (MON)\n25556 avi mA Due OX : 00082028, CA | |\n[N8555G1Z1 PAN: AAVENSSSSG =| Fssai: : |\nV8 5228 eWay : SMAN : DHANANJAY 01:15\nei F405. 2° B-540911 POS | MAHARASHTRA - 27\nFrroouct oescripTion sur | pack | Gry] prez] mrp. | RATE [earcHno [exp cosriposrd amour _|\nFy BABY SHAMPOO frwe 100m [af [106.00] 77.79) ozne| 2.5| 2.5| 77.70)\ni HM FACE WASH NEEM Hwe|som. [af [90.00] 64.28] so28| 9.0] 9.0[ 64.20).\n|\n\"\nPLUM, PILGRIM, DOT & KEY, FIX OERMA ALL RANGE AVAILABLE __ OS AMT : 267 . 0\nSANK: JANATA SAHAKARG BANK AVC NO : 014220100009813| AMOUNT | SCHAMT[DIBC AMT| TAXABLE | GcESS {CGE CGST AMTSGST[SGST AMY TOTAL AMT |\nFOC : J8BP0888014 BRANCH : TILAK ROAD 77.70 c.00 0.06 TVG 0.00] 2.5 1.94] 2.5% 1.94\n64.28 0.00 0.00 64.28 0.00] 9.0 5.79] 9.9 5.79\nVive hereby cortfy thet goods menhoned # Gus swoice w/are\nToPay in Words : ONE HUNORED FIFTY-SEVEN ONLY. :\nSEC\nContes thet he paracaters given shove are rue & Correct and = CN Ref ; Amt : - 44\noneet wicated “or NEW MAHALAXMI COSMETICS ; °\nsm esamen eooeane Oncaea ie eto On Ret ADILS Amt : 0.0\n‘2 [15:5215] Total Prod: 2 Toul QTY: 2 Round Of =: “.\nTRIPLICATE FOR SUPPLIER _Chkd E Pctad By | comestees shensten TO PAY 157.00\n—_ . v “t) aan eo. . ‘-_ b .\nee” | —_ _",
+    "source_file": "invoices/2026/12/WhatsApp_Image_2026-08-11_at_4_WEPyL4K.12.27_PM.jpeg",
+    "status": "review",
+    "ocr_confidence": 55.94,
+    "created_at": "2026-12-14T11:31:30.365Z",
+    "updated_at": "2026-12-14T11:32:28.443Z"
+  }
+},
+{
+  "model": "invoices.invoice",
+  "pk": 17,
+  "fields": {
+    "owner": 1,
+    "supplier_name": "SUYOG MEDICAL (AMBEGAON )",
+    "supplier_gstin": "27AFCFS0829N1ZM",
+    "buyer_name": "SHREE NARAYAN DISTRIBUTORS LLP",
+    "invoice_number": "S/41793",
+    "invoice_date": "2025-10-25",
+    "due_date": "2025-10-25",
+    "currency": "INR",
+    "subtotal": "1220.55",
+    "scheme_amount": "0.00",
+    "discount_amount": "64.24",
+    "cgst_amount": "30.51",
+    "sgst_amount": "30.51",
+    "igst_amount": "0.00",
+    "total_amount": "1281.57",
+    "round_off": "0.43",
+    "amount_payable": "1282.00",
+    "raw_text": "® 7\n__ | SHREE NARAYAN DISTRIBUTORS LLP «tl SUYOG MEDICAL (AMBEGAON ) TAX INVOICE WANNA\n“| SHOP NO 2 MIL NO 2897 PC : 2990\nSH@P NO 1, SHREE APARTMENT, NEAR ACHAL FARM AMBEGAON KURD, AMBEGAON KURD\nH.NO.798, AMBEGAON BK, PUNE - 411046. \\7.-0 4 InvNo :$/41793\nPH : 020-24481986, 8432006363 GST: PAN: ;\nEmail :sndllp23@gmail.com DL : 20-MH-PZ3-201052 20C-MH-PZ3-201054 21-MH-PZ3- Due Dt : 25/10/2025 CA\nPAN : AFCFS0829N FSSAI: REG NO: PR2990 eWay :\nGST : 27AFCFS0829N1ZM FSSAI : 11523081000244 SMAN : 15 - GUJAR [SUN] Tax Payable On Reverse Charge: Me\nDL : MH-PZ1-534692,MH-PZ1-534693, POS : MAHARASHTRA - 27 RATE | aucune\n300490 AIN |200 ML |CREMAFFIN MF SYRUP [4 1\\\\ 772622D7 04/28| 5.0] 5.0 rare eee ere\n300490 AIN |150 ML | DUPHALAC SYRUP 1 1 793181D7 06/27| 5.0] 5.0 ae pa peer\n300490 AVE|15S | CARDACE 2.5 MG TAB [2] (— 2 5NG005 02/28| 5.0] 5.0 en Ta: rea\n300490 CP! |30ML |SD-FUNZINM LOTION [2] (> 2\\\\ RD372 03/27| 5.0} 5.0] 164.6 ap 250.\n300432 GSK|15GM |EUMOSONE M CREAM [2] ;— 2 5HW19 12/26| 5.0) 5.0| 138.70 88 211.\n| | 300490 LUP|15S |NEBISTAR SATAB [1] 1 UB00143 06/26) 5.0] 5.0] 4124.85| 296.3 seh\n| 300490 MAC|15S |AMLOVAS £ MG [1] — 1 48252439A |02/30| 5.0| 5.0] _39.98| 30.48 30.\nl\n| ; , J\n. ba\na\nORDER NO :- 8432006363, 8432006464, 7276060245, 02024481986 tied\n| STASI SDS SST | Order No. LRT146523 Ord Date 25/10/2025 [1]\naS a eee | AMOUNT [SCHAMT[DISCAMT| TAXABLE SGST ANT TOTALAMT |\npe Naame take) “hier toes ey, Beas ae = ETA 1284.79 64.24 1220.55 0.00] 2.5% 30.52) 2.5% 30.51 1281.57 —\namount indicated represents the price actually charged & that there TRIBUTORS LLP CN Ref : TotaiAmt : Bl. e\nA 89 flow Additonal consideration directly or indirgclly trom the buyer . Neg : : -\nirae: N Ref : = =\nDeepali [ 10:22: | yee,\ntn see gl ee P Total Prod: 7 Total QTY: 10 RoundOff : | Beis\n; RECIPIENT CMGB i ee ee TO PAY _&__ 2282.00\nSebpet Te PUNE Jurisdiction —\n( F Medica A Tovtro Product, (+91 9750000658 / 9322704 445) -& OF",
+    "source_file": "invoices/2026/12/WhatsApp_Image_2026-12-15_at_10.42.09_AM_1.jpeg",
+    "status": "review",
+    "ocr_confidence": 65.42,
+    "created_at": "2026-12-15T05:16:39.822Z",
+    "updated_at": "2026-12-15T05:22:49.595Z"
+  }
+},
+{
+  "model": "invoices.invoice",
+  "pk": 18,
+  "fields": {
+    "owner": 1,
+    "supplier_name": "SHREE NARAYAN DISTRIBUTORS LLP",
+    "supplier_gstin": "27AFCFS0829N1ZM",
+    "buyer_name": "SUYOG MEDICAL (AMBEGAON )",
+    "invoice_number": "S/41793",
+    "invoice_date": "2025-10-25",
+    "due_date": "2025-10-25",
+    "currency": "INR",
+    "subtotal": "1220.55",
+    "scheme_amount": "0.00",
+    "discount_amount": "64.24",
+    "cgst_amount": "30.51",
+    "sgst_amount": "30.51",
+    "igst_amount": "0.00",
+    "total_amount": "1281.57",
+    "round_off": "0.43",
+    "amount_payable": "1282.00",
+    "raw_text": "® 7\n__ | SHREE NARAYAN DISTRIBUTORS LLP «tl SUYOG MEDICAL (AMBEGAON ) TAX INVOICE WANNA\n“| SHOP NO 2 MIL NO 2897 PC : 2990\nSH@P NO 1, SHREE APARTMENT, NEAR ACHAL FARM AMBEGAON KURD, AMBEGAON KURD\nH.NO.798, AMBEGAON BK, PUNE - 411046. \\7.-0 4 InvNo :$/41793\nPH : 020-24481986, 8432006363 GST: PAN: ;\nEmail :sndllp23@gmail.com DL : 20-MH-PZ3-201052 20C-MH-PZ3-201054 21-MH-PZ3- Due Dt : 25/10/2025 CA\nPAN : AFCFS0829N FSSAI: REG NO: PR2990 eWay :\nGST : 27AFCFS0829N1ZM FSSAI : 11523081000244 SMAN : 15 - GUJAR [SUN] Tax Payable On Reverse Charge: Me\nDL : MH-PZ1-534692,MH-PZ1-534693, POS : MAHARASHTRA - 27 RATE | aucune\n300490 AIN |200 ML |CREMAFFIN MF SYRUP [4 1\\\\ 772622D7 04/28| 5.0] 5.0 rare eee ere\n300490 AIN |150 ML | DUPHALAC SYRUP 1 1 793181D7 06/27| 5.0] 5.0 ae pa peer\n300490 AVE|15S | CARDACE 2.5 MG TAB [2] (— 2 5NG005 02/28| 5.0] 5.0 en Ta: rea\n300490 CP! |30ML |SD-FUNZINM LOTION [2] (> 2\\\\ RD372 03/27| 5.0} 5.0] 164.6 ap 250.\n300432 GSK|15GM |EUMOSONE M CREAM [2] ;— 2 5HW19 12/26| 5.0) 5.0| 138.70 88 211.\n| | 300490 LUP|15S |NEBISTAR SATAB [1] 1 UB00143 06/26) 5.0] 5.0] 4124.85| 296.3 seh\n| 300490 MAC|15S |AMLOVAS £ MG [1] — 1 48252439A |02/30| 5.0| 5.0] _39.98| 30.48 30.\nl\n| ; , J\n. ba\na\nORDER NO :- 8432006363, 8432006464, 7276060245, 02024481986 tied\n| STASI SDS SST | Order No. LRT146523 Ord Date 25/10/2025 [1]\naS a eee | AMOUNT [SCHAMT[DISCAMT| TAXABLE SGST ANT TOTALAMT |\npe Naame take) “hier toes ey, Beas ae = ETA 1284.79 64.24 1220.55 0.00] 2.5% 30.52) 2.5% 30.51 1281.57 —\namount indicated represents the price actually charged & that there TRIBUTORS LLP CN Ref : TotaiAmt : Bl. e\nA 89 flow Additonal consideration directly or indirgclly trom the buyer . Neg : : -\nirae: N Ref : = =\nDeepali [ 10:22: | yee,\ntn see gl ee P Total Prod: 7 Total QTY: 10 RoundOff : | Beis\n; RECIPIENT CMGB i ee ee TO PAY _&__ 2282.00\nSebpet Te PUNE Jurisdiction —\n( F Medica A Tovtro Product, (+91 9750000658 / 9322704 445) -& OF",
+    "source_file": "invoices/2026/12/WhatsApp_Image_2026-12-15_at_10_CJSoT6N.42.09_AM_1.jpeg",
+    "status": "approved",
+    "ocr_confidence": 65.42,
+    "created_at": "2026-12-15T05:19:40.292Z",
+    "updated_at": "2026-12-15T05:25:28.210Z"
+  }
+},
+{
+  "model": "invoices.invoice",
+  "pk": 19,
+  "fields": {
+    "owner": 1,
+    "supplier_name": "SAMARTH MEDICAL & GEN STORES",
+    "supplier_gstin": "27AACFN3926C1ZK",
+    "buyer_name": "NITIN AGENCY",
+    "invoice_number": "NA/106357",
+    "invoice_date": "2026-06-01",
+    "due_date": null,
+    "currency": "INR",
+    "subtotal": "581.64",
+    "scheme_amount": "0.00",
+    "discount_amount": "14.92",
+    "cgst_amount": "14.53",
+    "sgst_amount": "14.53",
+    "igst_amount": "0.00",
+    "total_amount": "610.70",
+    "round_off": "0.30",
+    "amount_payable": "611.00",
+    "raw_text": "~~ 7 GST TAX INVOICE DHANANJAY (6\nono BIA Ainl]| Invoice No : NA/106357** SAMARTH MEDICAL & GEN STORES\nrm alin fan OCOOStTc« Fae %|Date :01/06/2026 [MON] | SHOP NO.01,SANTOSHNAGAR, ANJALI NAGAR\nNn ON SEI | Pcode : 6437 KATRAJ PUNE - 411046. MAHARASHTRA - 27\nPHARMACEUTICAL DISTRIBUTORS raeerce PHONE : 9156341779,\nPune 411030. Bfob.: ' :\nTel.: 4461671, 24466259 E-Mail : nitnagencypuneomail com | DL NO : 20-423262, 21-423263, (CA) NAI106357**\nDrug Lie, No.: 208 362838, 218 362840 GST IN: 27AACFN3926C1ZK PO.: Reprint -1\n+ =| -FSSar No 4452403550023 print -\nDRL |D43 30049099 2 ATARAX SR 50MG 15 TABS V2502528 11/27 238.12 181.42 362.84\nue J24 30019079 1 TELMIKIND AMH 10 TABS C95Z002 01/28 118.53 90.31 90.31\nWAN] J26 21069099 2 URIKIND KM SACHET 5 GM 4AAIZ003 01/28 37.00 28.19 56.38\nINT |L16 power} 3g TRANCODOL DT 5MG 10 TABS v2600004 |12/27)/ 38-08 29.01 87.03\nSNe robo mops aye Oo, ° wey toupee Piet °\nPLU eb ep ke Ne ee a eee One : |\ntL’ : mos 4 |\n106357 D, J,L, ( Bills )\nTaPay In Viords : SIX HUNDRED ELEVEN ONLY. : °\n\"ROG LIFESCIENCES AVAILABLE eo conan : on 00\nrolumnaccucy | AMOUNT [SCHAMT]DISC AMT] TAXABLE | GCESS [GGST|CGST AMT|SGST 44,\n596. 0.00 14.92 981.64 0.00 5% 14.53] 2.5% 14.53 610.70 CD AMT ° 14.92\nWwW) GSTAMT : 29.06\n; \\ CN/IDN Amt : 0.00\nexpaneeesGon | —spe-se] —araa| —aeva2| —sunsea] —o.00] | sss] [ess] arora RR\nTOPAY &% 611\nee ee a ne FT of hes OTL",
+    "source_file": "invoices/2026/12/WhatsApp_Image_2026-12-15_at_10.42.06_AM.jpeg",
+    "status": "review",
+    "ocr_confidence": 60.5,
+    "created_at": "2026-12-15T05:26:02.476Z",
+    "updated_at": "2026-12-15T05:28:29.677Z"
+  }
+},
+{
+  "model": "invoices.invoice",
+  "pk": 21,
+  "fields": {
+    "owner": 1,
+    "supplier_name": "",
+    "supplier_gstin": "",
+    "buyer_name": "",
+    "invoice_number": "",
+    "invoice_date": null,
+    "due_date": null,
+    "currency": "INR",
+    "subtotal": "0.00",
+    "scheme_amount": "0.00",
+    "discount_amount": "0.00",
+    "cgst_amount": "0.00",
+    "sgst_amount": "0.00",
+    "igst_amount": "0.00",
+    "total_amount": "0.00",
+    "round_off": "0.00",
+    "amount_payable": "0.00",
+    "raw_text": "DHANU (BIBEWAD!) COUNTER\n-_ SAMARTH MEDICAL & GEN STORES GST TAX INVOICE\nANT. C. T. DISTRI BUTORS TRAJ,NR.KHANDOBA MANDIR,SANT OSH ___\n| > Oifice No. 1, Shop Na. 2, 8S, 859, Sadashiy Peth, i Inv.No. : CA/2627/69746\nwily | AJ Scar Dayan Prabodhini School, Audumbar Building, Pune-30, ff\nFemail: e.t.divtributors a gmail.com (©): 8SSSN0U332 ST : FSSAI: InvDt : 01/06/26 CASH\nTel : 29S1TNTR / 244ONTI1/ DELGSTIY NIGI72I DL: MH-PZ-2-423262,423263 AAT 1]! |\n. Mob, No. : 9011067587 / 8605017677 / 7722038080 | WH |\nDelyBoy:\n $SA1: 1523081000123 GST : 27AACFC812401ZT\nDL: 20B - 178469, 218-178470 PAN: AACFC8124D MAN: DHANU (BIBEWADI) Customer Copy 10:36\nne] HSN | COM| PRODUCT NAME old MRP | PACK paTcH No. | ExP.| MAP _| DISC% RATE AMOUNT\n| 40049099 }CO—- ZAPORIL 100 MG TAB 96.0010TAB | 3” T26-046 12/28 90.00 72.00 216.00\n2 30049099 MIC TRIPRIDE 2 MG TAB 353.9215TAB | 1 PKS0013 10/28 331.80 252.80 252.80\nhOTE:\nAMOUNT |SCHAMT|DISAMT| TAXABLE | GCESS |CGST/CGST AMT|SGST|SGST AMT| TOTAL AMT\n_|____ 0.00 | —0.00 | 0.00 | 0.00 | 0.00 9: 0.00 0.00\n_|___4e8.80 | 0.00 | 7.73 | 461.06 11.52 25% 11.52 424.11\nNC _|— 0.00 | 0.00 | 0.00 | 0.00 ) ooo 4% | 000 | 000\nser: rn: aes\nSHITAL _ 0.00 0.00 _ ee 0.00 G 0.00 9g 0.00 0.00\nTotal Item 2 468.80 0.00 461,06 4S4il\nTotal QTY:4 Keen For C. T. DISTRIBUTORS] CN Ref Total Amt: 484.09\n: fo)\nSEs Chekd By Pekd By | “ONES” Cash Disc: 7.74 Row DA ; 484.00\n. Subject to PUNE Jurisdiction(E & O. €.) Software bu: Dava Infotech Pvt Ltd O20-244549554/24453636",
+    "source_file": "invoices/2026/12/WhatsApp_Image_2026-12-15_at_10.42.07_AM_1.jpeg",
+    "status": "review",
+    "ocr_confidence": 64.6,
+    "created_at": "2026-12-15T05:31:34.732Z",
+    "updated_at": "2026-12-15T05:32:00.135Z"
+  }
+},
+{
+  "model": "invoices.invoice",
+  "pk": 22,
+  "fields": {
+    "owner": 1,
+    "supplier_name": "",
+    "supplier_gstin": "",
+    "buyer_name": "",
+    "invoice_number": "",
+    "invoice_date": null,
+    "due_date": null,
+    "currency": "INR",
+    "subtotal": "0.00",
+    "scheme_amount": "0.00",
+    "discount_amount": "0.00",
+    "cgst_amount": "0.00",
+    "sgst_amount": "0.00",
+    "igst_amount": "0.00",
+    "total_amount": "0.00",
+    "round_off": "0.00",
+    "amount_payable": "0.00",
+    "raw_text": "DHANU (BIBEWAD!) COUNTER\n-_ SAMARTH MEDICAL & GEN STORES GST TAX INVOICE\nANT. C. T. DISTRI BUTORS TRAJ,NR.KHANDOBA MANDIR,SANT OSH ___\n| > Oifice No. 1, Shop Na. 2, 8S, 859, Sadashiy Peth, i Inv.No. : CA/2627/69746\nwily | AJ Scar Dayan Prabodhini School, Audumbar Building, Pune-30, ff\nFemail: e.t.divtributors a gmail.com (©): 8SSSN0U332 ST : FSSAI: InvDt : 01/06/26 CASH\nTel : 29S1TNTR / 244ONTI1/ DELGSTIY NIGI72I DL: MH-PZ-2-423262,423263 AAT 1]! |\n. Mob, No. : 9011067587 / 8605017677 / 7722038080 | WH |\nDelyBoy:\n $SA1: 1523081000123 GST : 27AACFC812401ZT\nDL: 20B - 178469, 218-178470 PAN: AACFC8124D MAN: DHANU (BIBEWADI) Customer Copy 10:36\nne] HSN | COM| PRODUCT NAME old MRP | PACK paTcH No. | ExP.| MAP _| DISC% RATE AMOUNT\n| 40049099 }CO—- ZAPORIL 100 MG TAB 96.0010TAB | 3” T26-046 12/28 90.00 72.00 216.00\n2 30049099 MIC TRIPRIDE 2 MG TAB 353.9215TAB | 1 PKS0013 10/28 331.80 252.80 252.80\nhOTE:\nAMOUNT |SCHAMT|DISAMT| TAXABLE | GCESS |CGST/CGST AMT|SGST|SGST AMT| TOTAL AMT\n_|____ 0.00 | —0.00 | 0.00 | 0.00 | 0.00 9: 0.00 0.00\n_|___4e8.80 | 0.00 | 7.73 | 461.06 11.52 25% 11.52 424.11\nNC _|— 0.00 | 0.00 | 0.00 | 0.00 ) ooo 4% | 000 | 000\nser: rn: aes\nSHITAL _ 0.00 0.00 _ ee 0.00 G 0.00 9g 0.00 0.00\nTotal Item 2 468.80 0.00 461,06 4S4il\nTotal QTY:4 Keen For C. T. DISTRIBUTORS] CN Ref Total Amt: 484.09\n: fo)\nSEs Chekd By Pekd By | “ONES” Cash Disc: 7.74 Row DA ; 484.00\n. Subject to PUNE Jurisdiction(E & O. €.) Software bu: Dava Infotech Pvt Ltd O20-244549554/24453636",
+    "source_file": "invoices/2026/12/WhatsApp_Image_2026-12-15_at_10_vlHsKGi.42.07_AM_1.jpeg",
+    "status": "review",
+    "ocr_confidence": 64.6,
+    "created_at": "2026-12-15T05:32:54.736Z",
+    "updated_at": "2026-12-15T05:33:21.308Z"
+  }
+},
+{
+  "model": "invoices.invoice",
+  "pk": 23,
+  "fields": {
+    "owner": 1,
+    "supplier_name": "",
+    "supplier_gstin": "27AAXFD4492J1ZN",
+    "buyer_name": "",
+    "invoice_number": "S/39353",
+    "invoice_date": null,
+    "due_date": null,
+    "currency": "INR",
+    "subtotal": "0.00",
+    "scheme_amount": "0.00",
+    "discount_amount": "0.00",
+    "cgst_amount": "0.00",
+    "sgst_amount": "0.00",
+    "igst_amount": "0.00",
+    "total_amount": "0.00",
+    "round_off": "0.00",
+    "amount_payable": "0.00",
+    "raw_text": "DV PHARMA ‘SUYOG MEDICAL STOREO TAX INVOICE | Hi}\n| GRO FLR SHOP NO.2 MIL NO.2887 PC: 6613 |\nOF FICE NO 204/205, N [ RACHAL FARM AMBEGAON KURD\nCRISTAL CORPORATE ¢ - EGAON/KATRAJINARHE, PUNE - 411046. ‘InvNo :S/39353\nDIBVVEWADI, PUNE - 411037. HHAAHARASHTRA - 27 Pri’ 7385191866,7385191866 ‘Inv Dt: 16/07/2026 (THU)\nPH : 8118829339, 8421283501 ‘GST: PAN: lp Dt : 18/07/2026 CA\n* Emad dvpharmasales@gmail.com DL: MH-PZ3-201052, MH-PZ3-201053, MH-PZ3-201054 ‘Due :\nPAN : AAXFD4492J FSSAI: eWay:\nGST : 27AAXFD4492J1ZN . SHAN : 178 - RITIKA [ALL] | Taxts Payable On Revurse Charge : No\nDL : 208596400,21B596401, | POS : MAHARASHTRA - 27 foo ; | ewes. RATE | AMOUNT\n' HSN + LOC fMFG!PACK | PRODUCT DESCRIPTION | QTY | FREE | BATCH | EXP. DIS% | GST% ARP. 196.99. \" 196.90\"\naoa 4 TOR'15 TAB SITAXA 100MG 1) |2NK2NO008 =: 01/28 oO, a 51.55 39.28 Tho\nweit 9 .ABBIISTAB INDERAL 40 MG TABS ' 2 INB26001 | 12/28 7.0; 5.0 . ,\n: | |\n| |\n| :\n. L\nOO se\n. DELIVERTOSTORE .\nBANK : ICICI BANK AC NO :346105004088 . | AMOUNT .SCHAMT DISCAMT TAXABLE. GCESS CGST.CGST AMT SGST'SGSTAMT TOTAL AMT\n> IFSC: 1€1C0003461 BRANCH : MARKET YARD . 275.55 9-00) 13.29, 256.26 9.00! 2.54) 6.41) 2.5% 4.41 269.08\n- c ' ‘ ;\n' WARRANTY Use beredy cenuly that goods mentioned in this wivo.ceis’are ' ‘ ‘ 1 :\nmararted lo be of he pature end qualty wich Witrese purpot'aurpats to te. ’ ! :\nToPay In Words: TWO HUNDRED SIXTY-NINE ONLY. I ' _ . |\n- 275.55: 0.00 19.29 256.26 0.00 6.41. ' 6.41 269.08\nuN uct On ; ya ? a wae ae ‘ £\nonvcra vcseated represert ine prce setuaty charged & ha ere Fre Cy PHARMA KPA? CN Ret TotalAmt: 269.03\n© wre flow Ags tonal consderstion geo {rom the buyer . wlente ON Ree r. AD/ILS Amt : 0.0c\n© [203810] aw el PVRs ‘TotalProd 2 TotalQTy: 3 RoundOff : -.08\nRIG AAL FOR F PIENT Chad By Pexd By - Competent Signatory Caper TO AY Md 269 . 00\n: ” \" Perv.Balonce:\" \"> -- ~~~ Medica ny 7 1EZ2 TOF44S) fee OF\nSubject to PUNE Jurisaictont uu.cy A TTETe Products (643 aie otech WE Ltd O20-244 949547 44491030",
+    "source_file": "invoices/2026/12/WhatsApp_Image_2026-12-15_at_10.42.07_AM_2.jpeg",
+    "status": "review",
+    "ocr_confidence": 56.65,
+    "created_at": "2026-12-15T05:33:41.249Z",
+    "updated_at": "2026-12-15T05:34:16.756Z"
+  }
+},
+{
+  "model": "invoices.invoice",
+  "pk": 24,
+  "fields": {
+    "owner": 1,
+    "supplier_name": "",
+    "supplier_gstin": "",
+    "buyer_name": "",
+    "invoice_number": "",
+    "invoice_date": null,
+    "due_date": null,
+    "currency": "INR",
+    "subtotal": "0.00",
+    "scheme_amount": "0.00",
+    "discount_amount": "0.00",
+    "cgst_amount": "0.00",
+    "sgst_amount": "0.00",
+    "igst_amount": "0.00",
+    "total_amount": "0.00",
+    "round_off": "0.00",
+    "amount_payable": "0.00",
+    "raw_text": ": ' GST TAX INVOICE \\ “<i\nDV PHARMA SUYOG MEDICAL STOREO TAX INVOICE ey\nGRO FLR SHOP NO 2 Mit NO 2887 ak\nOF FICE NO 204/205. NEAR ACHAL FARM AMBEGAON KURD mn PC : 66153 «:\nCRISTAL CORPORATE f 1 AMBEGAONIKATRAJINARHE, PUNE - 411046. A inv No: .\nGIBWIEWADI. PUNE - 411037. 27 PH - 7385101666,7385191866 : $/38847 .\nPet : 0110828390, 6421283601 “GST: PAN: Inv Ot: 15/07/2026 (WED)\nEmad dvphermassissQ@omal. DL : MH-PZ3-201052, MH-PZ3-201053, MH-PZ3-201054 : a\nPast : AAXFO4402) FSSAI: ee : 17/07/2026 = CA\n@BT : ZIAAKFD440251ZN SMAN : 178 - RITIKA [ALL] Way : 7\nGA. : 208806400,218608401, POS : MAHARASHTRA - 27 ; _Tax 6 Payable On Reverse Charge : We\nan = LOC -MFG PACK _PRODUCT DESCRIPTION QTY FREE BATCH EXP, DIS% GST%, MRP ~ RATE AMOUNT\nSenne, RMD 10 TAB - DENSITA TAB ‘ 218.008 607 03/28. 0.0 5.0’ 158.44 120.72 zai.ce Rd\ngsowe'26 «= AJA''20TAB «MET XL 25 MG TAB 2. @q06226 02/729 «7.0. 5.0:__ 90.72, 69.11 138.:. 4\nys 634 WIN 103AB teYOEPAZ FORTE TAB 2! | TC00626 02/28 47.0 5.0 301-05 290.36 seo.7> J\n. ° ' ' .\nOF | , 3\n‘ | | ° ‘ ' .\na ‘ | ‘ ;\n{GAN : ICICI BANK AC NO :340106004008 {| AMOUNT \"SCHAMT'DISCAMT! TAXABLE GCESS [cost|cost amT'sGsT|sasT AMT TOTAL AMT AME\nOC : aCoeesest BRANCH : MARKET YARD ot, 960.38 36.22. 50.33! 872.83 6.00. 2.58) 21.84, 2.80) 21.64 917. Sima.\n— ee en a | i , . : \\ ‘ ‘ 2!\nTaPay in Words: NINE HUNDRED EIGHTEEN ONLY. to oa. bo Hd ¥ -#\n7 ee 960.30| 36.22[ 50.33] 873.83 0.00] [ aa-04) / 22.04 917.5%: sig\nCastine tas te percater pen Sve ore Hu0 8 Or ere For DV PHARMA NR oo TotalAmt : 917. oP\nspan tom Aaetonsconfsoaten Gracy LySrechy 2y fom ie bape. 7 ON Re AD/LS Amt : 0 RY\np { 304208 } NB: ve ; | Total Prod 3 Total QTY: 6 RoundOf : ean\nquo PAAL FOR. NT Chia By Pckd Dy | CompetmGigmetery = tC - ' eee TO PAY zg 918. - ao\nebgeat To PUNE Jaristiction. Medica A Tovero Product. (243 4750000658 / 1522704445) ae, oF Soe",
+    "source_file": "invoices/2026/12/WhatsApp_Image_2026-12-15_at_10.42.07_AM.jpeg",
+    "status": "review",
+    "ocr_confidence": 53.83,
+    "created_at": "2026-12-15T05:35:33.936Z",
+    "updated_at": "2026-12-15T05:36:12.413Z"
+  }
+},
+{
+  "model": "invoices.invoice",
+  "pk": 25,
+  "fields": {
+    "owner": 1,
+    "supplier_name": "",
+    "supplier_gstin": "27AAHCK2490E1ZJ",
+    "buyer_name": "",
+    "invoice_number": "",
+    "invoice_date": "2025-10-25",
+    "due_date": null,
+    "currency": "INR",
+    "subtotal": "0.00",
+    "scheme_amount": "0.00",
+    "discount_amount": "0.00",
+    "cgst_amount": "0.00",
+    "sgst_amount": "0.00",
+    "igst_amount": "0.00",
+    "total_amount": "0.00",
+    "round_off": "0.00",
+    "amount_payable": "0.00",
+    "raw_text": "CUSTOVER COPY TYELA ORD.NO.: KTINIE areryGST TAX INVOICE d.\na shreell ~ wis SUYOG MEDICAL STORE - \\. C\nty KUNDAN DISTRIBUTORS F LTD. AMBEGAON KH.NR.ACHAL FARM,PLs.2 |\n|i, _j PHARMACEUTICAL DISTRIBUTORS GR.FL.SHOP NO.2,SR.NO.2897, A\naN ISO 9001-2015 CERTIFIED DISTRIBUTIORS. @N AMBEGAON KH,PUNE p tMod CASH\n: TT ayment Mode:\nSREY MNE-SATARAROAD, PUNE 411009, | GSTIN: PLEASE PROVIDE GST NO. Salesman: SHASHI\nTol.: 020-6868 63 63, E-mail sinfo@kundandistributors.com | D.L.NO.: — 20-201052,20C-201053,21-201 054 Invoice No.: SRC80598\nGSTIN : 27AAHCK2490E1ZJ = (PARVATI) } Time of Invoice: 44 40 (NISHAA) State Code: MA} Invoice Date: 25-10-2025\n(iF HSN PRODUCTDESCRIPTION PACK QTY. SCH BATCHNO. EXP. TLRP. RATE DISC GST — AMOUNT |\n010-CoR| 20049039 | RESPICURE - LS JUNIOR SYP comt | 5| 1 | Los9soos | 05-27 | 106.97 | 81.50 | 9.37 | 5.0| 407.50 '\nL | 20032039 | ROSULIP ASP 150 | 1scap | _2| [Girsz4004 | 07-26| 135.87] 103.52] 4.76] 5.0] 207.04\n; |\nCHECKED BY: BIAGYASHRIEK NAKTE 838 ***IHAPPY DIW :\nust . r ¥ 4°, 4 eee ATL & PROS 0 Ne o \"ICAI:\nGstel TAXABLE kore eti592025 #-Dolive - 9175930252-/-BAL-AMT: 1& PROSPEROUS NEW YEA\nee GROSS 614.54\n5.0 ;\n600.41 30.02 ‘ \\\\ C.D.: 14.13\n\\v» P TOPAY — 630.00\n; adorns topes TOTGST: 30.02 \"",
+    "source_file": "invoices/2026/12/WhatsApp_Image_2026-12-15_at_10.42.08_AM_1.jpeg",
+    "status": "review",
+    "ocr_confidence": 59.66,
+    "created_at": "2026-12-15T05:37:00.241Z",
+    "updated_at": "2026-12-15T05:38:13.722Z"
+  }
+},
+{
+  "model": "invoices.invoice",
+  "pk": 26,
+  "fields": {
+    "owner": 1,
+    "supplier_name": "ANAND MEDILINK PVT. LTD.",
+    "supplier_gstin": "27ABDCA3427C1Z4",
+    "buyer_name": "SUYOG MEDICAL STORES",
+    "invoice_number": "C/102565",
+    "invoice_date": "2025-10-25",
+    "due_date": "2025-11-14",
+    "currency": "INR",
+    "subtotal": "2278.17",
+    "scheme_amount": "0.00",
+    "discount_amount": "70.46",
+    "cgst_amount": "56.95",
+    "sgst_amount": "56.95",
+    "igst_amount": "0.00",
+    "total_amount": "2392.07",
+    "round_off": "-0.07",
+    "amount_payable": "2392.00",
+    "raw_text": "SUYOG MEDICAL STORES |\nTAX INVOICE\n~\nGR.FL.SH.NO. NR. ACHAL FARM\nPCode : 5506\nANAND MEDILINK PVT. LTD\nHN\n698/839\nMBEGAON KURD\nInvoice No\nC/102565\nBR GADGIL STRET\nAmbegaon Bk. Pune\nPUNE - 411030. MAHARASHTRA - 27\nPHONE : 7385191866\nInv Date\n25/10/2025\nPH : 29523481 ,82,83,84,85,\nEmail\nDue Date\n14/11/2025\nCASH\nEmail anandmedicaldist@amall com\nGSTIN\nPAN\nDLNO : 20-201052, 20C-201053, 21-201054\neWay No\nGST: S 2TABDCA3A27C1Z4 PAN : ABDCA3427C\nSMan\nDELIVERY\nDA\nOL: 208-610352,218-610353,\nPOS : MAHARASHTRA - 27\nEXP.\nMF | HSN\nGST?\nM.R.P.\nRATE | AMOUNT |\nse [rac [prooverasenren | ar\nYe BATCH\n392\n40\n“14 | CA5Y012-\n05/27\nMA} 30049039\n5.0\n103.01\n78.48\n10 TAB | MONTICOPE TAB [6]\nMA| 30049029\n5.0\n236.25\n180.00\n720.00\n40 CAP | CANDIFORCE 200 MG CAP [5]\n+1|G35Y021\n04/27\nes\n1 | G45Y010\n04/27\nMA| 30049029\n5.0\n137\n91\n105.08\n420.32\n40CAP | CANDIFORCE 1Q0MG CAP [5]\n5.0\n107.76\n82.11\n246.33\nC51\n40 TAB | TELMIKIND-AMH TAB [3]\nC95Y012\n04/27\nMA| 30049079\nwee et eee en dh ee eee ee en ne ee ee emer errr et\n5.0\n124.60\n94.93\n569.58\nO79\n60 ML |LEVOCETM SYP [9]\n| LCE25009\n06/27\nHF |30049039\nXY\nC, O ( Bills )\n102565\nOS AMT\n1976.00\nOrder No\nAMD4342602\n| AMOUNT | SCH AMT|DISCAMT| TAXABLE |\n| Order Date : 26/10/2025\n0.00\n0.00\n0.00\n| GCESS [CGST|CGST AMTISGST|SGST AMT] TOTAL AMT |\n1\n2348.63\n0.00\n70.46\n0.00\n0.00) 0.0%\n0.00) 0.0%\n0.00\n0.00\nICICI BANK BRANCH :- VIMANNAGAR\n0.00\n0.00\n0.00\n2278.17\n70.46) 2.5%\n56.95) 2.5%\n56.95\n2392.07\n\\ FSC :1CIC0000816 A/C : 777705606768\n0.00\n0.00\n0.00\n0.00\n0.00] 6.0%\n0.00) 6.0%\n0.00\n0.00\n0.00\n0.00\n0.00\n0.00] 9.0%\n0.00/ 9.0%\n0.00\n0.00\nNINETY-TWO ON\nToPay In Words : wr? THOUSAND THREE HUNDRED\nas\n0.00\n0.00/14. 0%\n0.00)14.0%\n0.00\n00\nTL ML\nSeat chanted represents\nCah ea a\nCorrect and\n& that there\na] | CN Ref\nfon\naf consideration dive di scp che ri\nthe buyer\nara 4\nInv Amt\n2392.\n‘\nFor pease MEDILINK PVT. LTD.\not'-o\n(ya\n4\nyas\nDN Ref\nCN/DN Amt\na,\n4\nSeat\nhe\nTPROD: §\nRG\nasOTt\n-, BY;\nOGRIGINAL FOR RECIPIE,\nPckd B\nAuthor\n\"oe\n239\n— +e ag +\nTQTY: 28\nve\naeeoe\n_.Print Prine 6 Shoggodore [gs:53:47]\nMedica A Ti\nPied\nOEEES) .\n- —BhAR\n_—~— a",
+    "source_file": "invoices/2026/12/WhatsApp_Image_2026-12-15_at_10.42.08_AM_2.jpeg",
+    "status": "approved",
+    "ocr_confidence": 72.61,
+    "created_at": "2026-12-15T05:39:02.242Z",
+    "updated_at": "2026-12-15T06:59:09.496Z"
+  }
+},
+{
+  "model": "invoices.invoice",
+  "pk": 27,
+  "fields": {
+    "owner": 1,
+    "supplier_name": "",
+    "supplier_gstin": "27ABDCA3427C1Z4",
+    "buyer_name": "",
+    "invoice_number": "C/102566",
+    "invoice_date": "2025-10-25",
+    "due_date": "2025-11-14",
+    "currency": "INR",
+    "subtotal": "0.00",
+    "scheme_amount": "0.00",
+    "discount_amount": "0.00",
+    "cgst_amount": "0.00",
+    "sgst_amount": "0.00",
+    "igst_amount": "0.00",
+    "total_amount": "0.00",
+    "round_off": "0.00",
+    "amount_payable": "0.00",
+    "raw_text": "SUYOG MEDICAL STORES\nTAX INVOICE\nANAND MEDILINK PVT. LTD\nGR.FL.SH.NO. NR. ACHAL FARM\nPCode 5506 —\n638/839\nAMBEGAON KURD\nA\natt eater =\nBR GADGIL STRET\nAmbegaon Bk. Pune\nInvoice No\n: C/102566\nPUNE - 411030. MAHARASHTRA - 27\nPHONE : 7385191866\n| Email\nInv Date\n25/10/2025\nPH : 29523481 ,82,83,84,85,\nGSTIN\nPAN\nDue Date\n14/11/2025\nCASH\nEmail ‘anandmedicaldist@gmail.com\nFSSAI\nDLNO : 20-201052, 20C-201053, 21-201054\neWay No.\nGST : 27ABDCA3427C1Z4 PAN : ABDCA3427C\n| SMan\n: DELIVERY\nG.DADA\nDL : 20B-610352,21B-610353.\n|\n_| POS: MAHARASHTRA - 27\n| EXP.\n/MF| HSN\nRATE AMOUNT\nLoc\nPACK PRODUCT DISCRIPTION\n_| atv\n| FREE| BATCH ©\n|GST% M.R.P.\n<n\n|\n169.06\n128.81\n644.05\n5 1 | VH-S12003 loa |KP 21069099 | 5.0\nU44 oa IMUNOCRYPT GOLD SYP [6]\n|\n:\nU( Bills )\n“4 02566_\nOS AMT\n3712 .00\nOrderNo : AMD4342502\nOrder Date : 26/10/2025\nAMOUNT | SCH AMT DISC AMT\nTAXABLE | GCESS\n‘CGST |CGST AMT|SGST SGST\nTOTAL AMT\ne0\n0.00\n0.00\n0.00\n00\n0.00; 0.0%\n0.00) 0.03\n0\n00\n0.00)\nReverse Charge : No\n——\n644.05\n0.00)\n19.32)\n624\n73\n19.32) 2.5%\n15.61] 2.5%\n15.61)\n655.\nCICI BANK BRANCH » - VIMANNAGAR\n0.00\n0.00)\n0 00)\n00\n0.00) 6.0%\n0.00) 6.0%\n0.00\nQ.\nFSC :ICIC0000916 A/C : 777705606768\n0.00\n0.00!\n0.00\n00\n0.00\n9.0%\n0,00) 9.08\n0.00\noO.\nfoPay In Words : SIX HUNDRED FIFTY-SIX ONLY.\n0.00\n0\n0.00\n00\n0.00\n4.0%\n0.00/14 .0%)\n0\n0.\n644.05\n0\n19.32\n624\n73\n0.0\n0\n655.\nertiied that the particulars given above are\n“oat\n:\n|\n15.61)\n15.6\na\nmoun indicated represents the\n99 flew Additonal consideration\nFor ANAN\niw | CN Ref\ninv Amt\n655.\nGirectly or indirectly from\nhe yea\nDN Ref\nCN/DN Amt\noO.\nge PVT. LTD\nLB:\nyo\nFetter\nof\nTPROD: 4\nRIGINAL FOR RECIPIENT — Chkd By\nPokd By _\nOQ\nTQTY: 6\nG\nPrint By : Bhagyashree [ 22:51:47 ]\na\nMedica A Tovero Pi",
+    "source_file": "invoices/2026/12/WhatsApp_Image_2026-12-15_at_10.42.08_AM.jpeg",
+    "status": "review",
+    "ocr_confidence": 77.92,
+    "created_at": "2026-12-15T06:55:59.494Z",
+    "updated_at": "2026-12-15T06:58:08.508Z"
+  }
+},
+{
+  "model": "invoices.invoice",
+  "pk": 28,
+  "fields": {
+    "owner": 1,
+    "supplier_name": "",
+    "supplier_gstin": "",
+    "buyer_name": "",
+    "invoice_number": "C/102565",
+    "invoice_date": "2025-10-25",
+    "due_date": "2025-11-14",
+    "currency": "INR",
+    "subtotal": "0.00",
+    "scheme_amount": "0.00",
+    "discount_amount": "0.00",
+    "cgst_amount": "0.00",
+    "sgst_amount": "0.00",
+    "igst_amount": "0.00",
+    "total_amount": "0.00",
+    "round_off": "0.00",
+    "amount_payable": "0.00",
+    "raw_text": "SUYOG MEDICAL STORES |\nTAX INVOICE\n~\nGR.FL.SH.NO. NR. ACHAL FARM\nPCode : 5506\nANAND MEDILINK PVT. LTD\nHN\n698/839\nMBEGAON KURD\nInvoice No\nC/102565\nBR GADGIL STRET\nAmbegaon Bk. Pune\nPUNE - 411030. MAHARASHTRA - 27\nPHONE : 7385191866\nInv Date\n25/10/2025\nPH : 29523481 ,82,83,84,85,\nEmail\nDue Date\n14/11/2025\nCASH\nEmail anandmedicaldist@amall com\nGSTIN\nPAN\nDLNO : 20-201052, 20C-201053, 21-201054\neWay No\nGST: S 2TABDCA3A27C1Z4 PAN : ABDCA3427C\nSMan\nDELIVERY\nDA\nOL: 208-610352,218-610353,\nPOS : MAHARASHTRA - 27\nEXP.\nMF | HSN\nGST?\nM.R.P.\nRATE | AMOUNT |\nse [rac [prooverasenren | ar\nYe BATCH\n392\n40\n“14 | CA5Y012-\n05/27\nMA} 30049039\n5.0\n103.01\n78.48\n10 TAB | MONTICOPE TAB [6]\nMA| 30049029\n5.0\n236.25\n180.00\n720.00\n40 CAP | CANDIFORCE 200 MG CAP [5]\n+1|G35Y021\n04/27\nes\n1 | G45Y010\n04/27\nMA| 30049029\n5.0\n137\n91\n105.08\n420.32\n40CAP | CANDIFORCE 1Q0MG CAP [5]\n5.0\n107.76\n82.11\n246.33\nC51\n40 TAB | TELMIKIND-AMH TAB [3]\nC95Y012\n04/27\nMA| 30049079\nwee et eee en dh ee eee ee en ne ee ee emer errr et\n5.0\n124.60\n94.93\n569.58\nO79\n60 ML |LEVOCETM SYP [9]\n| LCE25009\n06/27\nHF |30049039\nXY\nC, O ( Bills )\n102565\nOS AMT\n1976.00\nOrder No\nAMD4342602\n| AMOUNT | SCH AMT|DISCAMT| TAXABLE |\n| Order Date : 26/10/2025\n0.00\n0.00\n0.00\n| GCESS [CGST|CGST AMTISGST|SGST AMT] TOTAL AMT |\n1\n2348.63\n0.00\n70.46\n0.00\n0.00) 0.0%\n0.00) 0.0%\n0.00\n0.00\nICICI BANK BRANCH :- VIMANNAGAR\n0.00\n0.00\n0.00\n2278.17\n70.46) 2.5%\n56.95) 2.5%\n56.95\n2392.07\n\\ FSC :1CIC0000816 A/C : 777705606768\n0.00\n0.00\n0.00\n0.00\n0.00] 6.0%\n0.00) 6.0%\n0.00\n0.00\n0.00\n0.00\n0.00\n0.00] 9.0%\n0.00/ 9.0%\n0.00\n0.00\nNINETY-TWO ON\nToPay In Words : wr? THOUSAND THREE HUNDRED\nas\n0.00\n0.00/14. 0%\n0.00)14.0%\n0.00\n00\nTL ML\nSeat chanted represents\nCah ea a\nCorrect and\n& that there\na] | CN Ref\nfon\naf consideration dive di scp che ri\nthe buyer\nara 4\nInv Amt\n2392.\n‘\nFor pease MEDILINK PVT. LTD.\not'-o\n(ya\n4\nyas\nDN Ref\nCN/DN Amt\na,\n4\nSeat\nhe\nTPROD: §\nRG\nasOTt\n-, BY;\nOGRIGINAL FOR RECIPIE,\nPckd B\nAuthor\n\"oe\n239\n— +e ag +\nTQTY: 28\nve\naeeoe\n_.Print Prine 6 Shoggodore [gs:53:47]\nMedica A Ti\nPied\nOEEES) .\n- —BhAR\n_—~— a",
+    "source_file": "invoices/2026/12/WhatsApp_Image_2026-12-15_at_10_BSjXheC.42.08_AM_2.jpeg",
+    "status": "review",
+    "ocr_confidence": 72.61,
+    "created_at": "2026-12-15T06:59:37.351Z",
+    "updated_at": "2026-12-15T07:02:03.867Z"
+  }
+},
+{
+  "model": "invoices.invoice",
+  "pk": 29,
+  "fields": {
+    "owner": 1,
+    "supplier_name": "",
+    "supplier_gstin": "27AFCFS0829N1ZM",
+    "buyer_name": "",
+    "invoice_number": "",
+    "invoice_date": "2025-10-25",
+    "due_date": "2025-10-25",
+    "currency": "INR",
+    "subtotal": "0.00",
+    "scheme_amount": "0.00",
+    "discount_amount": "0.00",
+    "cgst_amount": "0.00",
+    "sgst_amount": "0.00",
+    "igst_amount": "0.00",
+    "total_amount": "0.00",
+    "round_off": "0.00",
+    "amount_payable": "0.00",
+    "raw_text": "TAX INVOICE\nTSUYOG MEDICAL (AMBEGAON )\nSAREE NARAYAN DISTRIBUTORS LLP\nPC : 2990\nIk\n|\nNNT\nSHOP NO 2 MIL NO 2897\nURD, AMBEGAON KURD\nSHQP NO 1, SHREE APARTMENT,\nNEAR ACHAL FARM AMBEGAON K\nInv No\n$/41793\nHNO. 798,\nAMBEGAON BK, PUNE - 411046.\n\\7- 94\nSADASHIV PETH, PUNE - 411030. MAHARASHTRA - 27\nPH : ,7385191866\nInv Dt\n25/10/2025 (SAT)\nPH : 020-24481986, 8432006363\nGST: PAN\nDue Dt\n25/10/2025\nCA\nDL : 20-MH-PZ3-201052 200-MH-\nPZ3-201054 21-MH-PZ3-\nEmail :sndllp23@gmail.com\nFSSA!\nREG NO : PR2990\neWay\nPAN : AFCFS0829N\nSMAN : 15 - GUJAR [SUN]\nTax is Payable On Reverse Charge\nNo.\nGST : 27AFCFS0829N1ZM FSSAI : 11523081000244\nPOS : MAHARASHTRA - 27\nDL : MH-PZ1-534692,MH-PZ1-534693,\n[war | eA\nQTY\n289\n63\n220\n67\n220.67\njusn_| Loc |\n[PACK | PRODUCT DESCRIPTION\n72622D7\n04/28\n87\n150\n00\n150.00\n300490\nAIN | 200 ML\nCREMAFFIN MF SYRUP\nal)\n06/27\n196\n125\n04\n300490\nAIN | 150 ML\nDUPHALAC SYRUP\n1\ni ¢\n93181D\n02/28\n82\n06\n62\n52\n300490\nAVE|15S\nCARDACE 2.5 MG TA\n2) C~\n5NG005\n164\n67\n125\n46\n50.92\n300490\nCPI\n30 ML\nRD372\n03/27\n138\n70\n105\n68\n211.36\nSD-FUNZI NM LOTION [2]\n5HW19\n12/26\n296\n32\n90 32\n300432\nGSK) 15GM\nEUMOSONE M CREAM [2] -—\nUB00143\n06/26\n414\n85\n30.48\n300490\nLUP}15S\nNEBISTAR SA TAB [1]\n18252439A\n02/30\n39\n98\n30\n48\n300490\nMAC} 15S\nAMLOVAS £ MG [1] —\n63, 8432006464, 7276060245, 02024481986\nORDER NO: a\nato\nz Onisr No. Enegeent Be Date 28/1 pete tt)\neS\nak\nam §\nMOUNT\nISC AMT ile\nS11 iveuo;\nAili\nSax Lads!\nqe\nas;\nbee\nALE\nene We seb) cay that goods mentioned in os kavaive cela\nran\nHe ng\nre and 9\ni\nhich Wine\n[a8 73] 0.00] 64.24\neh an\n——e —\n.\nGeum indicated represents the price actually charged & that there\nCertified that the particulars given above are true & correci and\nFor SHREE NARAYAN DISTRIBUTORS LLP\nCust Ref\nis no flow Addiional consideration directly or indirgcily from the buyer\nON Ref:\nRoundOff\n-4\nDeepali [ 10:22:08 AM ]\n® 4\n4\nTotal Prod: 7 Total QTY: 10\nORIGINAL FOR RECIPIENT\nChkd B\nPekd B\nCom;\nint Signato:\nTO PAY\ne\nSubyict To PUNE Jurindiction\nEk OF\n4\nMedica A Tortro Product, (+92 9750000658 / 932\n-_\nIE a ee SS — os\n—\noo\nos\n*",
+    "source_file": "invoices/2026/12/WhatsApp_Image_2026-12-15_at_10_2zRtpLP.42.09_AM_1.jpeg",
+    "status": "review",
+    "ocr_confidence": 75.07,
+    "created_at": "2026-12-15T07:20:14.125Z",
+    "updated_at": "2026-12-15T07:22:00.108Z"
+  }
+},
+{
+  "model": "invoices.invoice",
+  "pk": 30,
+  "fields": {
+    "owner": 1,
+    "supplier_name": "Suyog Medical",
+    "supplier_gstin": "",
+    "buyer_name": "Ara 4 Inv Amt 2392.",
+    "invoice_number": "C/102565",
+    "invoice_date": "2025-10-25",
+    "due_date": "2025-11-14",
+    "currency": "INR",
+    "subtotal": "0.00",
+    "scheme_amount": "0.00",
+    "discount_amount": "0.00",
+    "cgst_amount": "0.00",
+    "sgst_amount": "0.00",
+    "igst_amount": "0.00",
+    "total_amount": "0.00",
+    "round_off": "0.00",
+    "amount_payable": "0.00",
+    "raw_text": "SUYOG MEDICAL STORES |\nTAX INVOICE\n~\nGR.FL.SH.NO. NR. ACHAL FARM\nPCode : 5506\nANAND MEDILINK PVT. LTD\nHN\n698/839\nMBEGAON KURD\nInvoice No\nC/102565\nBR GADGIL STRET\nAmbegaon Bk. Pune\nPUNE - 411030. MAHARASHTRA - 27\nPHONE : 7385191866\nInv Date\n25/10/2025\nPH : 29523481 ,82,83,84,85,\nEmail\nDue Date\n14/11/2025\nCASH\nEmail anandmedicaldist@amall com\nGSTIN\nPAN\nDLNO : 20-201052, 20C-201053, 21-201054\neWay No\nGST: S 2TABDCA3A27C1Z4 PAN : ABDCA3427C\nSMan\nDELIVERY\nDA\nOL: 208-610352,218-610353,\nPOS : MAHARASHTRA - 27\nEXP.\nMF | HSN\nGST?\nM.R.P.\nRATE | AMOUNT |\nse [rac [prooverasenren | ar\nYe BATCH\n392\n40\n“14 | CA5Y012-\n05/27\nMA} 30049039\n5.0\n103.01\n78.48\n10 TAB | MONTICOPE TAB [6]\nMA| 30049029\n5.0\n236.25\n180.00\n720.00\n40 CAP | CANDIFORCE 200 MG CAP [5]\n+1|G35Y021\n04/27\nes\n1 | G45Y010\n04/27\nMA| 30049029\n5.0\n137\n91\n105.08\n420.32\n40CAP | CANDIFORCE 1Q0MG CAP [5]\n5.0\n107.76\n82.11\n246.33\nC51\n40 TAB | TELMIKIND-AMH TAB [3]\nC95Y012\n04/27\nMA| 30049079\nwee et eee en dh ee eee ee en ne ee ee emer errr et\n5.0\n124.60\n94.93\n569.58\nO79\n60 ML |LEVOCETM SYP [9]\n| LCE25009\n06/27\nHF |30049039\nXY\nC, O ( Bills )\n102565\nOS AMT\n1976.00\nOrder No\nAMD4342602\n| AMOUNT | SCH AMT|DISCAMT| TAXABLE |\n| Order Date : 26/10/2025\n0.00\n0.00\n0.00\n| GCESS [CGST|CGST AMTISGST|SGST AMT] TOTAL AMT |\n1\n2348.63\n0.00\n70.46\n0.00\n0.00) 0.0%\n0.00) 0.0%\n0.00\n0.00\nICICI BANK BRANCH :- VIMANNAGAR\n0.00\n0.00\n0.00\n2278.17\n70.46) 2.5%\n56.95) 2.5%\n56.95\n2392.07\n\\ FSC :1CIC0000816 A/C : 777705606768\n0.00\n0.00\n0.00\n0.00\n0.00] 6.0%\n0.00) 6.0%\n0.00\n0.00\n0.00\n0.00\n0.00\n0.00] 9.0%\n0.00/ 9.0%\n0.00\n0.00\nNINETY-TWO ON\nToPay In Words : wr? THOUSAND THREE HUNDRED\nas\n0.00\n0.00/14. 0%\n0.00)14.0%\n0.00\n00\nTL ML\nSeat chanted represents\nCah ea a\nCorrect and\n& that there\na] | CN Ref\nfon\naf consideration dive di scp che ri\nthe buyer\nara 4\nInv Amt\n2392.\n‘\nFor pease MEDILINK PVT. LTD.\not'-o\n(ya\n4\nyas\nDN Ref\nCN/DN Amt\na,\n4\nSeat\nhe\nTPROD: §\nRG\nasOTt\n-, BY;\nOGRIGINAL FOR RECIPIE,\nPckd B\nAuthor\n\"oe\n239\n— +e ag +\nTQTY: 28\nve\naeeoe\n_.Print Prine 6 Shoggodore [gs:53:47]\nMedica A Ti\nPied\nOEEES) .\n- —BhAR\n_—~— a",
+    "source_file": "invoices/2026/12/WhatsApp_Image_2026-12-15_at_10_2IkrsIa.42.08_AM_2.jpeg",
+    "status": "review",
+    "ocr_confidence": 72.61,
+    "created_at": "2026-12-15T07:54:37.236Z",
+    "updated_at": "2026-12-15T07:56:10.801Z"
+  }
+},
+{
+  "model": "invoices.invoice",
+  "pk": 31,
+  "fields": {
+    "owner": 1,
+    "supplier_name": "KUNDAN DISTRIBUTORS PVT. LTD.",
+    "supplier_gstin": "27AAHCK2490E1ZJ",
+    "buyer_name": "SUYOG MEDICAL STORE",
+    "invoice_number": "SRC80598",
+    "invoice_date": "2025-10-25",
+    "due_date": null,
+    "currency": "INR",
+    "subtotal": "614.54",
+    "scheme_amount": "0.00",
+    "discount_amount": "14.13",
+    "cgst_amount": "0.00",
+    "sgst_amount": "0.00",
+    "igst_amount": "0.00",
+    "total_amount": "630.00",
+    "round_off": "0.00",
+    "amount_payable": "630.00",
+    "raw_text": "—_\nPinel.\nca\nGST TAX INVOICE\nCUSTO'ER COPY\nsy\n{| Shreoj}\nM/S\nSUYOG MEDICAL STORE -\nKUNDAN DISTRIBUTORS F\n‘YLTD,\nAMBEGAON KH.NR.ACHAL FARM, PL. <\n‘PHARMACEUTICAL DISTRIBUTORS\nGR.FL.SHOP NO.2,SR.NO.2897\n|\nhh\nHMM\nYR\n1SO 9001-2015 CERTIFIED DISTRIBUTIORS.\nAMBEGAON KH,PUNE\nPayment Mode:\nCASH\nSURVEY 43/44 P.NO, 1,2,3, PARVATI INDUSTRIAL ESTATE\nGSTIN\nPLEASE PROVIDE GST NO\nSalesman\nSHASHI\nPUNE-SATARA ROAD, PUNE -411009\n20-201052,20C-201053,21-201054\nInvoice No\nTel.: 020-6868 63 63, E-mail :info@kundandistributors.com | D.L.NO\nSRC80598\nGSTIN : 27AAHCK2490E1ZJ\n(PARVATI)\nTime of Invoice\nState Code\nMA\nInvoice Date\n25-10-2025\n11:47 (NISHAA)\n( iF HSN\nPRODUCT DESCRIPTION _\nPACK QTY.\nSCH\n_ BATCH NO. EXP. ©\nOELRP.\n\"RATE\nDISC =G\nGST% AM OUNT ]\n010-COR| 30049099 RESPICURE - LS JUNIOR SY\n60 ML\n5\n1 | L0895005\n05-27\n106.97\n81.50\n9.37\n407.50\n|\nL\n30049039 | ROSULIP ASP 150\n15 CAP\n2\n135.87\n103.52\n4.76\nGIRS24004\n07-26\n207.04 |\na ™\n‘\\\n\\\na\ntf\na /\n——\n| 7\n\\\n|\n‘ye\na eee\n|\nNc\ncust cana RY: BHA GYASTIRE NAKTE 838 ono PAPPY WALI & PROSPEROUS NEW YRAR\nGST AMT\n2\n~~9175930252\nKUNDAN DISTRIDUTORS\nGROSS\n614.54\nC.D.\n14.13\nTOT GST\nTO PAY\n630.00\nAuthorised Signature\n30.02",
+    "source_file": "invoices/2026/12/WhatsApp_Image_2026-12-15_at_10_VgGioG1.42.08_AM_1.jpeg",
+    "status": "review",
+    "ocr_confidence": 74.42,
+    "created_at": "2026-12-15T09:36:05.562Z",
+    "updated_at": "2026-12-15T09:41:29.969Z"
+  }
+},
+{
+  "model": "invoices.invoice",
+  "pk": 33,
+  "fields": {
+    "owner": 1,
+    "supplier_name": "DV PHARMA",
+    "supplier_gstin": "27AAXFD4492J1ZN",
+    "buyer_name": "SUYOG MEDICAL STORE0",
+    "invoice_number": "S/39353",
+    "invoice_date": "2026-07-16",
+    "due_date": "2026-07-18",
+    "currency": "INR",
+    "subtotal": "275.55",
+    "scheme_amount": "0.00",
+    "discount_amount": "19.29",
+    "cgst_amount": "6.41",
+    "sgst_amount": "6.41",
+    "igst_amount": "0.00",
+    "total_amount": "269.08",
+    "round_off": "-0.08",
+    "amount_payable": "269.00",
+    "raw_text": "SUYOG MEDICAL STOREO\nTAX INVOICE\nDV PHARMA\nGRO FLR SHOP NO.2 MIL NO.2887\nPC : 6613\n|\nIN\nOFFICE NO 204/205\n!\n2 AGHAL FARM AMBEGAON KURD\nCRISTAL CORPORATE\n‘\nEGAON/KATRAJ/INARHE, PUNE - 411046\nInv No\nS/39353\nBIBWEWADI, PUNE - 411037. MAHARASHTRA - 27\nPH’ 7385191866,7385191866\nInv Dt\nPH : 8118829339, 8421283501\n'GST: PAN\n16/07/2026 (THU)\nDL : MH-PZ3-201052, MH-PZ3-201053, MH-PZ3-201054\nDue Dt\n18/07/2026\nCA\nEmail ‘dvpharmasales@gmail.com\nPAN : AAXFD4492,\nFSSAI\neWay\nGST : 27AAXFD4492J1ZN\nSMAN : 178 - RITIKA [ALL]\nTax is Payable On Reverse Charge : No\nDL : 20B596400,21B596401,\n| POS : MAHARASHTRA - 27\n|\nRATE\nAMOUNT\nHSN\nLoc MFG| PACK\n, PRODUCT PRESCRIPTION\n}\nQTY\nFREE BATCH\nEXP. DIS%\nGST%\nM.R.P.\n|\n01/28\n7.0)\n5.0\n258.99\n196.99\n196.99\n300490 7\nTOR|15 TAB SITAXA 100MG\nat\nNK2NO008\n5.0\n51.55\n39.28\n78.5!\n300420 Q\nABB | 15TAB\nINDERAL 40 MG TABS\n2\nINB26001\n12/28\n7.0)\net’\n/e\nNi\nDELIVER TO STORE\nBANK : ICIC] BANK AC NO :346105004088\nAMOUNT | SCH AMT DISC AMT\nTAXABLE GCESS CGST|CGSTAMTSGST'SGSTAMT TOTAL AMT\nIFSC ; ICIC0003461 BRANCH : MARKET YARD\n275.55\n0.00\n19.249\n200/20\n0.00; 2.5%\n6.41) 2.5%\n6.41\n269.08\n'\n.\nWARRANTY We hereby certify that goods mentioned in this invoice is/are\n|\nwarranted \\o be of\npurpols.to be.\n|\n|\nToPay in Words :\nTwo HUNDRED SIXTY-NINE ONLY.\n4\n|\n275.55)\n0.00\nne)\n256.26\n0.00\n6.41\n6.41\n269.08\nrepresents the resasiee ie eM, abv & att ie:\nFor DV PHARMA\nMea\nBike\nCN Ref\nTotal Amt\n269.08\n© no flow Additonal consideration\nay\nCust Ref\nOo.\nos\nA\ntag\nce\nDN Ref\nAD/LS Amt\n& [10:38:10]\nWW\nTolal Prod 2 TotalQTY: 3\nORIGINAL FOR\nea\nse\nAY\n269.\n= aie ee\nMedica A Torero Pr\noolunct. (+41\nO2o\no—\na\nrau, —\nai",
+    "source_file": "invoices/2026/12/WhatsApp_Image_2026-12-15_at_10_y0UAV2m.42.07_AM_2.jpeg",
+    "status": "review",
+    "ocr_confidence": 76.19,
+    "created_at": "2026-12-15T10:18:11.319Z",
+    "updated_at": "2026-12-15T10:20:00.289Z"
+  }
+},
+{
+  "model": "invoices.invoice",
+  "pk": 35,
+  "fields": {
+    "owner": 1,
+    "supplier_name": "C. T. DISTRIBUTORS",
+    "supplier_gstin": "27AACFC8124D1ZT",
+    "buyer_name": "SAMARTH MEDICAL & GEN STORES",
+    "invoice_number": "CA/2627/69746",
+    "invoice_date": "2026-06-01",
+    "due_date": null,
+    "currency": "INR",
+    "subtotal": "468.80",
+    "scheme_amount": "0.00",
+    "discount_amount": "7.73",
+    "cgst_amount": "11.52",
+    "sgst_amount": "11.52",
+    "igst_amount": "0.00",
+    "total_amount": "484.11",
+    "round_off": "-0.11",
+    "amount_payable": "484.00",
+    "raw_text": "~~ ae\nDHANU (BIBEWADI)\nCOUNTER\nSAMARTH MEDICAL & GEN STORES\nGST TAX INVOICE\nC. T. DISTRIBUTORS\nKATRAJ, NR.KHANDOBA MANDIR,SANT OSH\nOffice No. 1, Shop No. 2, 858, 859, Sadashiv Peth,\nInv.No\nCA/2627/69746\nPH '\nNear Dayan Prabodhini School, Audumbar Building, Pune- 40.\nST\nFSSAI\nmy ee\n01/06/26 CASH\nE-mail : ectdistributorsi@ gmail.com (©) : 8888800332\nTel. ; 29517178 / 24464721/ 24464722/ 24464723\nDL\nMH-PZ-2-423262,423263\nn\ns\nMob, No. : 9011067587 / 8605017677 / 7722038080\n~AMATCA\nDelyBoy\nEE\nPSSA! ; 11523081000123\nGST : 27AACFC8124D12T\nDi : 2068 - 178469, 216-178470\nPAN : AACFC8124D\nS MAN: DHANU (BIBEWADI)\n— |\nCustomer Copy 10:36\nRATE\nPRODUCT NAME Old MRP\nPACK\nQTY\nSCH\nBATCH NO\nEXP\nMRP\n——_\n| pisc% | GST\nAMOUNT\nmn. | sw | com\n+\n90.00\n5.0\n72.00 |\n216.00\n0¢\nPORIL 100 MG TAB\n96.00 10 TAB\n3\n126-046\n12/28\n0049099\nIc\nIPRIDE 2 MG TAB\n353.92 15 TAB\n)\nKSO0013\n10/28\n331.80\n5.0\n252.80\n252.80\naf,\nf\n0.00\n0,00\n0.00\n0.00\n0.00\n0.00\n0.00\nf\n468.80\n0.00\n7.73\n461.06\n5%\n11,52\n25%\n11.52\n484.11\n0.00\n0.00\n0.00\n0.00\n0,00\n0.00\nSEF? SHITAL\n0.00\n0.00\n0.00\n0.00\n0.00\n0.00\nJ.U0\nTotal Item 2\nUi\n[| |\nTRIG,\nFor C. T. DISTRIBUTORS | CN Ref\nTotal QTY:4\nox\nTotal Amt .\ne\nJa\nAD/LS\nig\ns\nCash Disc: 7.74\nPe.\nNE\nSah\nSacks PUNE Jurisdiction(E & O. E.)\nSoftware by : D.",
+    "source_file": "invoices/2026/12/WhatsApp_Image_2026-12-15_at_10_L53HH58.42.07_AM_1.jpeg",
+    "status": "approved",
+    "ocr_confidence": 76.28,
+    "created_at": "2026-12-15T10:51:33.080Z",
+    "updated_at": "2026-12-15T10:55:49.969Z"
+  }
+},
+{
+  "model": "invoices.invoice",
+  "pk": 38,
+  "fields": {
+    "owner": 1,
+    "supplier_name": "DV PHARMA",
+    "supplier_gstin": "27AAXFD4492J1ZN",
+    "buyer_name": "SUYOG MEDICAL STORE",
+    "invoice_number": "S/38847",
+    "invoice_date": "2026-07-15",
+    "due_date": "2026-07-17",
+    "currency": "INR",
+    "subtotal": "960.38",
+    "scheme_amount": "0.00",
+    "discount_amount": "50.33",
+    "cgst_amount": "21.84",
+    "sgst_amount": "21.84",
+    "igst_amount": "0.00",
+    "total_amount": "917.51",
+    "round_off": "0.49",
+    "amount_payable": "918.00",
+    "raw_text": "\"\nGST TAX INVOICE\nTAX INVOICE\nSUYOG MEDICAL STOREO\nOV PHARMA\nGRO FLR SHOP NO.2 MIL NO.2887\nPC ; 6613\nI\nSo\noo,\nNEAR ACHAL FARM AMBEGAON KURD\n@\nOFFICE NO 204/205,\nf\nAMBEGAON/KATRAJ/NARHE, PUNE - 411046.\nInv No\nS/38847\nCRISTAL CORPORATE\nPH : 73851 a1 866,7385191866\nInv Dt\n45/07/2026 (WED)\nBIBWEWADI, PUNE - 411037. MAHARASHTR-** 27\n‘GST: P.\nPH : 8118829339, 8421283501\nDL: MH-PZ3-201082, MH-PZ3-201053, MH-PZ3-201054\nDue Dt\n17/07/2026\nCA\nEmail dvpharmasales@gmail. com\nFSSAI:\neWay\nPAN : AAXFD4492J\nSMAN : 178 - RITIKA [ALL]\nTax is Payable On Reverse Charge : No\nGST : 27AAXFD4492J1ZN\nPOS : MAHARASHTRA - 27\nDL : 208596400,21B596401,\nN.LR-P.\nRATE\nAMOUNT\n|\nLoc\nMFG | PACK\nPRODUCT DESCRIPTION\nQTy\nFREE BATCH\nEXP. | DIS% GST%\n5.0\n158.44\n120.72\n241\nHSN\n_\n2 |15.00%\n| D607\n03/28\n0.\n69.11\n138\nsou0s9\n~ RMD 10 TAB - DENSITA TAB\nGT06226\n02/29\n5.0\n90.71\n300490 28\nAJA |20TAB\nET XL 25 MG TAB\n|\nTC00626\n02/28\n2\n5.0\n381.09\n290.36\n580.”\n3004\n634\nWIN, 10TAB tMYOSPAZ FORTE TAB\n|\n|\n—\n|\n:\n-\n—_\n—\n—\n——\n—_\n-\n—\n|\n-\nDELIVER TO STORE, ~\n—-\n—\nGST AMT SGST|\nSGST AMT TOTAL AMT\n:\n“AMOUNT\nSCH H AMT | DISC > AMT\n~ TAXABLE | GCESS |C\n917.51\nBANK : ICICI BANK AC NO CAC NO :346105004088 °\n36. 22\\\n50.33\n873.83\n0.00) 2.5%\nos costa\ncm 2.5%\n21.64!\nIFSC : 1CIC0003461 BRANCH : MARKET YARD\n960.38\n:\n|\n|\n|\nWARRANTY | IWe hereby certify that goods mentioned dint this invoice is/are\n|\n|\nata tact\nipurpot\n-*)\n|\n917.51.\nToPay in Words : NINE HUNDRED EIGHTEEN ONLY.\n'\n873.83)\nee te ——\n21.84)\n21.84\n|\n960 38 |\n0.00] |\nTotal Amt\n917550\nCertified that the particulars given above are true & correct and\nFor DV PHARMA\nCN Ref\nquneert wicated represents the price actually charged & that there\nCust Ref\nAD/LS Amt\n0,00\n@ 00 Gem Adollonal consideration directly or Cs from the buyer .\n——- ——\nDN Ref\nRoundOff\nAg\nTotal Prod: 3 Total QTY; &\ng [104202 ]\n\\\n'\nTO PAY\nz\n918.00\nFOR RECIPIENT ~Chkd By\nPckd By | Competent Signatory\nF.& OF\n“Medica A re overo Product, (+44 4750000\n658 / asaaiees +s)\n—\"\nSe ee\nSubpeet To PUNE Jurisdiction\nee\nae FN ee\n~\n——\na\n: al",
+    "source_file": "invoices/2026/12/WhatsApp_Image_2026-12-15_at_10_Jq6U0Yq.42.07_AM.jpeg",
+    "status": "review",
+    "ocr_confidence": 72.01,
+    "created_at": "2026-12-16T05:12:24.634Z",
+    "updated_at": "2026-12-16T05:17:59.214Z"
+  }
+},
+{
+  "model": "invoices.invoice",
+  "pk": 44,
+  "fields": {
+    "owner": 1,
+    "supplier_name": "NITIN AGENCY",
+    "supplier_gstin": "27AACFN3926C1ZK",
+    "buyer_name": "SAMARTH MEDICAL & GEN STORES",
+    "invoice_number": "NA/106357",
+    "invoice_date": "2026-06-01",
+    "due_date": null,
+    "currency": "INR",
+    "subtotal": "596.56",
+    "scheme_amount": "0.00",
+    "discount_amount": "14.92",
+    "cgst_amount": "14.53",
+    "sgst_amount": "14.53",
+    "igst_amount": "0.00",
+    "total_amount": "610.70",
+    "round_off": "0.30",
+    "amount_payable": "611.00",
+    "raw_text": "Ay\n335 Ce\n33\nGST TAX INVOICE\n-\n+\nle\nf=] Invoice No : NA/106357**\nSAMARTH MEDICAL &\nGEN STORES\n:| Date\n: 01/06/2026 [ MON ]\nSHOP NO.01,SANTOSHNAGAR, ANJALI\nKATRAJ PUNE - 411046. MAHARASHTRA - 27\nGAR\nfie |PCode : 6437\nPHONE : 9156341779,\n“2\nDISTRIBUTORS\npt.,\np. Bharat Natya Mandir,\noReee\nGSTIN:\nPAN :\n213197 |\n72\nit\n3, 9822269694\nDL NO : 20-423262, 21-423263,\n59 E-Mail : nitinagencypune@gmail.com\ntil\nl\n(CA) NA/106357**\n2836, 21B 362840 GST IN : 27AACFN3926C1ZK\nIl\nReprint - 1\nQTY + FREE | PRODUCT DESCRIPTION\nBATCH NO\nEXP.\nMRP\nRATE\nAMOUNT\n181\n42\n362.84\n30049099\nATARAX SR 50MG 15 TABS\nV2502528\n238.12\n30049079\nTELMIKIND AMH 10 TABS\nC95Z002\n01/28\n118.53\n90\n31\n90.31\n126\n21069099\n01/28\n37.00\n28\n19\n56.38\nURIKIND KM SACHET 5 GM\n48A1Z003\n87.03\nWNFE bh\nTRANCODOL DT 5MG 10 TABS\nV2600004\n12/27\n38.08\n29\nOl\n| : g ae\n\\|\nounjaro\n06357 D, J,L, ( Bills )\nTe\nIn Words : SIX HUNDRED ELEVEN ONLY.\nTot Prod: 4 Tot Qty:8\nTOTAL AMT :\n610.70\nLIFESCIENCES AVAILABLE\nSCH AMT\n0.00\nSCH AMT | DISC AMT\nNITIN AGENCY\n0.00\n14.92\nTAXABLE | GCESS |CGST|CGST AMT|SGST|SGST AMT| TOTAL AMT CD AMT\n581.64\n0.00] 2.5%\n14.53\n2.5%\n14.53\n610.70\n14.92\nGST AMT\n29.06\nCNIDN Amt\n0.00\nW)\nRoundOff\n30\n| 586-56[ 0-00] a4-92| —“sex.64| 0.00) | 44-53] | aa-58]_ 10.70\nTO PAY a? 611\n_\n~—\n—\nSubject to PUNE Jurisdiction(E & O. E.)\nSoftware by : Dava Infotech Pvt Ltd 020-\ntlle:\nbu\n——\nee\nee\n————EeE————e\n—=\n_\n=\n/",
+    "source_file": "invoices/2026/12/WhatsApp_Image_2026-08-11_at_4_WvNbA5V.12.29_PM_1.jpeg",
+    "status": "review",
+    "ocr_confidence": 77.02,
+    "created_at": "2026-12-16T06:45:42.090Z",
+    "updated_at": "2026-12-16T06:46:31.777Z"
+  }
+},
+{
+  "model": "invoices.invoice",
+  "pk": 45,
+  "fields": {
+    "owner": 1,
+    "supplier_name": "",
+    "supplier_gstin": "",
+    "buyer_name": "Suyog Medical Store",
+    "invoice_number": "NMC/122100",
+    "invoice_date": null,
+    "due_date": "2025-10-25",
+    "currency": "INR",
+    "subtotal": "0.00",
+    "scheme_amount": "0.00",
+    "discount_amount": "0.00",
+    "cgst_amount": "0.00",
+    "sgst_amount": "0.00",
+    "igst_amount": "0.00",
+    "total_amount": "6.00",
+    "round_off": "0.00",
+    "amount_payable": "0.00",
+    "raw_text": "—_\nTAX INVOICE\nSUYOG MEDICAL STORE\nWEW MAHALAXMI COSMETICS\n|\nGR.FL.SHOP NO.2 MIL.NO.\nPC : 1220\nLL\n10P NO. 2 & 3.875 AB GANGA SAGAR APARTME\n2897 NEAR ACHAL FARM, AMBEGAON KHURD\nInv No\nNMC/122100\n!\n@R GADGIL STREET\nAMBEGOAN KHURD, PUNE - 411046.\nSADASHIV PETH, PUNE - 411030. MAHARASHTRA - 27) PH : 7385191866\nInv Dt\n4 25/10/2025 (SAT)\n:\nPH : 9172537397, 9175537397, 9284829026\n'GST: PAN:\nDue Dt : 25/10/2025\nCA\n4\nEmail .\nil.com\nDL : MH-PZ3-201052, MH-PZ3-201053, MH-PZ3-201054\nSMAN : DADA GUJAR 12:12\nGST : 27AAVFN8555G12Z1\nPAN : AAVFNS555G\nFSSAI:\nREG NO : PR1220\nFSSA) 11523081\njexvey,;\n| Tax is Payable On Reverse Charge : No\nDL : 208-540910,21B-540911,\n__. POS : MAHA\n=“ MAHARASHTRA - 27\nGST% AMOUNT\nM.R.P. | RATE\nBATCH NO ex\nHSN PRODUCT T DESCRIPTION _\n_/MFG | PACK | QTY\n100.00\n77. 05 |-\naa\n9.0)\n77.05%\neee BOROPLUS CREAM SOFTCARE _\na\nELI\n50ML\n—\n1\n| FREE\n9.0\n9.0)\n161.80\nGOD\n1 PACK\n2\\t—\n105.00\n=\n80.90 |-\n—\nwere! GOOD KNIGHT GOLD MACHINE _\n53.93 |-\n9.0)\n90\n107.86\nssw\" LIVON HAIR SERUM\n—————\n—————E Ss\n‘MLI\n20ML |\n2th | 70.00\n208.11)\nREC (125 ML\n83.00\nel\n69.37 |-\n= =\n01/29\n2.5 |\n2.51\nyeorer* DETTOL LIQUID\n——— Es\n72.00 |-\n05/27\nZao\nZioD\n144.00\nssore!! MOOV SPRAY\n4rec fiscu [ 15 GM\nalt 84, 00\nREC |80GM\n_ 339.37 |\n281.05 |\n07/28' 2.5\n2.5\n281.0\njeer! MOOV SPRAY\nvane\npurl’\na\n———\n-—\n—\n-\n“PLUM, P\nPILGRIM, DOT & KEY, FIX DERMA ALL F RANGE AVAILABLE\n—_—<$=» 9 —— —\nSex:\nBANK AIC NO: ‘AIG NO : 014230100003813\nL AM\nOUNT | SCH AMT) DISC AMT _TAXABL\n==\nE| GCESS ESS_|CGST CGST\nSGST SGSTAMT,_T TOTAL AMT |\n°\n* ISRPNDN0N14 BRANCH : TILAK ROAD\n633.16\n0.06\n0.00}\n633.16\n0.00\noa}.\nee 83) 2.5%\n1S. 15.83!\n409\n664.\n346.71\n0.00\n0.00)\n346.71\n0.00}\n9.0%\n31.20) 9.0%\nA >|\ncartify that goods mentioned in this invoice is/are\nweumreeted (0 be of the nature\nToPay in Words : ONE THOUSAND SEVENTY-FOUR ONLY.\n———\n$79.87\n0.00\n979.87 als 65 0.00\n47.03\nLead al\n10\nComtiiied hel the particulars above are true & correct and\nCN Ref:\ndl\nW/\nheel edicated represents the price actually charged & that there\nFor NEW MAHALAXMI COSMETICS\nCust Ref :\nTotal Amt\n6m how Adadonal\nor indirectly from the buyer\nDNR\nAD/LS Amt\n4 [1202:18 J]\nTotal Prod: 6 Total QTY\nRoun\nJT\nGUIGINAL FOR RECIPIENT\na\n1674.\nChkd By __Pckd By | competent Signatory _\n_——-\n-—\n000:\nE& Qe\nGubjct To PUNE Jurisdiction\nMedica A Tovero Product, (+4 q\nSAAS OC =\n2 a\n_-——-—\n— — ee Se\n—",
+    "source_file": "invoices/2026/12/WhatsApp_Image_2026-12-15_at_10.42.09_AM.jpeg",
+    "status": "review",
+    "ocr_confidence": 69.24,
+    "created_at": "2026-12-16T06:48:31.250Z",
+    "updated_at": "2026-12-16T06:49:17.782Z"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 1,
+  "fields": {
+    "invoice": 6,
+    "description": "CELEBREX 200MG",
+    "hsn_sac": "30049069",
+    "quantity": "1.000",
+    "unit": "10CAP",
+    "mrp": "206.00",
+    "rate": "156.95",
+    "tax_percent": "5.00",
+    "amount": "156.95"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 3,
+  "fields": {
+    "invoice": 8,
+    "description": "B-TEX OINTMENT",
+    "hsn_sac": "",
+    "quantity": "3.000",
+    "unit": "",
+    "mrp": "28.00",
+    "rate": "20.46",
+    "tax_percent": "5.00",
+    "amount": "61.38"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 4,
+  "fields": {
+    "invoice": 8,
+    "description": "LOOKMANEHAYAT TEL",
+    "hsn_sac": "",
+    "quantity": "1.000",
+    "unit": "",
+    "mrp": "73.00",
+    "rate": "55.61",
+    "tax_percent": "5.00",
+    "amount": "55.61"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 5,
+  "fields": {
+    "invoice": 8,
+    "description": "SAPAT LOTION BIG",
+    "hsn_sac": "",
+    "quantity": "1.000",
+    "unit": "",
+    "mrp": "70.00",
+    "rate": "55.56",
+    "tax_percent": "5.00",
+    "amount": "55.56"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 6,
+  "fields": {
+    "invoice": 8,
+    "description": "SAPAT MALAM",
+    "hsn_sac": "",
+    "quantity": "3.000",
+    "unit": "",
+    "mrp": "33.00",
+    "rate": "26.19",
+    "tax_percent": "5.00",
+    "amount": "78.57"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 7,
+  "fields": {
+    "invoice": 8,
+    "description": "RINGOZONE OINTMENT",
+    "hsn_sac": "",
+    "quantity": "2.000",
+    "unit": "",
+    "mrp": "38.50",
+    "rate": "30.06",
+    "tax_percent": "5.00",
+    "amount": "60.12"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 8,
+  "fields": {
+    "invoice": 9,
+    "description": "CANDID-B CREAM [SMALL]",
+    "hsn_sac": "",
+    "quantity": "1.000",
+    "unit": "10 GM",
+    "mrp": "129.37",
+    "rate": "98.57",
+    "tax_percent": "5.00",
+    "amount": "98.57"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 9,
+  "fields": {
+    "invoice": 9,
+    "description": "RAMCOR 2.5 MG CAP",
+    "hsn_sac": "",
+    "quantity": "1.000",
+    "unit": "1X10",
+    "mrp": "49.77",
+    "rate": "37.92",
+    "tax_percent": "5.00",
+    "amount": "37.92"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 10,
+  "fields": {
+    "invoice": 9,
+    "description": "PILEX FORTE OINT",
+    "hsn_sac": "",
+    "quantity": "1.000",
+    "unit": "30 GM",
+    "mrp": "150.00",
+    "rate": "114.28",
+    "tax_percent": "5.00",
+    "amount": "114.28"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 11,
+  "fields": {
+    "invoice": 9,
+    "description": "CALCIFIT 250 MG",
+    "hsn_sac": "",
+    "quantity": "1.000",
+    "unit": "1X30",
+    "mrp": "126.56",
+    "rate": "96.43",
+    "tax_percent": "5.00",
+    "amount": "96.43"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 12,
+  "fields": {
+    "invoice": 9,
+    "description": "ZERODOL-SP TAB",
+    "hsn_sac": "",
+    "quantity": "2.000",
+    "unit": "1#10",
+    "mrp": "139.69",
+    "rate": "106.44",
+    "tax_percent": "5.00",
+    "amount": "212.88"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 13,
+  "fields": {
+    "invoice": 10,
+    "description": "HEMPUSHPA SYRUP",
+    "hsn_sac": "",
+    "quantity": "1.000",
+    "unit": "",
+    "mrp": "267.18",
+    "rate": "216.31",
+    "tax_percent": "5.00",
+    "amount": "216.31"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 19,
+  "fields": {
+    "invoice": 13,
+    "description": "ZAPORIL 100 MG TAB",
+    "hsn_sac": "30049099",
+    "quantity": "3.000",
+    "unit": "TAB",
+    "mrp": "90.00",
+    "rate": "72.00",
+    "tax_percent": "5.00",
+    "amount": "216.00"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 20,
+  "fields": {
+    "invoice": 13,
+    "description": "TRIPRIDE 2 MG TAB",
+    "hsn_sac": "30049099",
+    "quantity": "1.000",
+    "unit": "TAB",
+    "mrp": "331.80",
+    "rate": "252.80",
+    "tax_percent": "5.00",
+    "amount": "252.80"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 21,
+  "fields": {
+    "invoice": 15,
+    "description": "CLOP-G CREAM",
+    "hsn_sac": "30049060",
+    "quantity": "1.000",
+    "unit": "",
+    "mrp": "44.37",
+    "rate": "33.81",
+    "tax_percent": "5.00",
+    "amount": "33.81"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 22,
+  "fields": {
+    "invoice": 15,
+    "description": "CIPLAR-40 MG",
+    "hsn_sac": "30049060",
+    "quantity": "1.000",
+    "unit": "",
+    "mrp": "51.65",
+    "rate": "39.35",
+    "tax_percent": "5.00",
+    "amount": "39.35"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 23,
+  "fields": {
+    "invoice": 15,
+    "description": "METOLAR AM 25",
+    "hsn_sac": "30049060",
+    "quantity": "1.000",
+    "unit": "",
+    "mrp": "102.95",
+    "rate": "78.44",
+    "tax_percent": "5.00",
+    "amount": "78.44"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 24,
+  "fields": {
+    "invoice": 15,
+    "description": "CUTISOFT LOTION",
+    "hsn_sac": "30049060",
+    "quantity": "1.000",
+    "unit": "",
+    "mrp": "285.90",
+    "rate": "217.82",
+    "tax_percent": "5.00",
+    "amount": "217.82"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 25,
+  "fields": {
+    "invoice": 16,
+    "description": "HIM BABY SHAMPOO",
+    "hsn_sac": "30049011",
+    "quantity": "1.000",
+    "unit": "",
+    "mrp": "106.00",
+    "rate": "77.70",
+    "tax_percent": "5.00",
+    "amount": "77.70"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 26,
+  "fields": {
+    "invoice": 16,
+    "description": "HIM FACE WASH NEEM",
+    "hsn_sac": "33049990",
+    "quantity": "1.000",
+    "unit": "",
+    "mrp": "90.00",
+    "rate": "64.28",
+    "tax_percent": "18.00",
+    "amount": "64.28"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 27,
+  "fields": {
+    "invoice": 17,
+    "description": "CREMAFFIN MF SYRUP [1]",
+    "hsn_sac": "300490",
+    "quantity": "1.000",
+    "unit": "",
+    "mrp": "289.63",
+    "rate": "220.67",
+    "tax_percent": "5.00",
+    "amount": "220.67"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 28,
+  "fields": {
+    "invoice": 17,
+    "description": "DUPHALAC SYRUP [1]",
+    "hsn_sac": "300490",
+    "quantity": "1.000",
+    "unit": "",
+    "mrp": "196.87",
+    "rate": "150.00",
+    "tax_percent": "5.00",
+    "amount": "150.00"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 29,
+  "fields": {
+    "invoice": 17,
+    "description": "CARDACE 2.5 MG TAB [2]",
+    "hsn_sac": "300490",
+    "quantity": "2.000",
+    "unit": "",
+    "mrp": "82.06",
+    "rate": "62.52",
+    "tax_percent": "5.00",
+    "amount": "125.04"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 30,
+  "fields": {
+    "invoice": 17,
+    "description": "SD-FUNZI NM LOTION [2]",
+    "hsn_sac": "300490",
+    "quantity": "2.000",
+    "unit": "",
+    "mrp": "164.67",
+    "rate": "125.46",
+    "tax_percent": "5.00",
+    "amount": "250.92"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 31,
+  "fields": {
+    "invoice": 17,
+    "description": "EUMOSONE M CREAM [2]",
+    "hsn_sac": "300432",
+    "quantity": "2.000",
+    "unit": "",
+    "mrp": "138.70",
+    "rate": "105.68",
+    "tax_percent": "5.00",
+    "amount": "211.36"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 32,
+  "fields": {
+    "invoice": 17,
+    "description": "NEBISTAR SA TAB [1]",
+    "hsn_sac": "300490",
+    "quantity": "1.000",
+    "unit": "",
+    "mrp": "414.85",
+    "rate": "296.32",
+    "tax_percent": "5.00",
+    "amount": "296.32"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 33,
+  "fields": {
+    "invoice": 17,
+    "description": "AMLOVAS 5 MG [1]",
+    "hsn_sac": "300490",
+    "quantity": "1.000",
+    "unit": "",
+    "mrp": "39.98",
+    "rate": "30.48",
+    "tax_percent": "5.00",
+    "amount": "30.48"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 34,
+  "fields": {
+    "invoice": 18,
+    "description": "CREMAFFIN MF SYRUP [1]",
+    "hsn_sac": "300490",
+    "quantity": "1.000",
+    "unit": "",
+    "mrp": "289.63",
+    "rate": "220.67",
+    "tax_percent": "5.00",
+    "amount": "220.67"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 35,
+  "fields": {
+    "invoice": 18,
+    "description": "DUPHALAC SYRUP [1]",
+    "hsn_sac": "300490",
+    "quantity": "1.000",
+    "unit": "",
+    "mrp": "196.87",
+    "rate": "150.00",
+    "tax_percent": "5.00",
+    "amount": "150.00"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 36,
+  "fields": {
+    "invoice": 18,
+    "description": "CARDACE 2.5 MG TAB [2]",
+    "hsn_sac": "300490",
+    "quantity": "2.000",
+    "unit": "",
+    "mrp": "82.06",
+    "rate": "62.52",
+    "tax_percent": "5.00",
+    "amount": "125.04"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 37,
+  "fields": {
+    "invoice": 18,
+    "description": "SD-FUNZI NM LOTION [2]",
+    "hsn_sac": "300490",
+    "quantity": "2.000",
+    "unit": "",
+    "mrp": "164.67",
+    "rate": "125.46",
+    "tax_percent": "5.00",
+    "amount": "250.92"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 38,
+  "fields": {
+    "invoice": 18,
+    "description": "EUMOSONE M CREAM [2]",
+    "hsn_sac": "300432",
+    "quantity": "2.000",
+    "unit": "",
+    "mrp": "138.70",
+    "rate": "105.68",
+    "tax_percent": "5.00",
+    "amount": "211.36"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 39,
+  "fields": {
+    "invoice": 18,
+    "description": "NEBISTAR SA TAB [1]",
+    "hsn_sac": "300490",
+    "quantity": "1.000",
+    "unit": "",
+    "mrp": "414.85",
+    "rate": "296.32",
+    "tax_percent": "5.00",
+    "amount": "296.32"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 40,
+  "fields": {
+    "invoice": 18,
+    "description": "AMLOVAS 5 MG [1]",
+    "hsn_sac": "300490",
+    "quantity": "1.000",
+    "unit": "",
+    "mrp": "39.98",
+    "rate": "30.48",
+    "tax_percent": "5.00",
+    "amount": "30.48"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 41,
+  "fields": {
+    "invoice": 19,
+    "description": "ATARAX SR 50MG 15 TABS",
+    "hsn_sac": "30049099",
+    "quantity": "2.000",
+    "unit": "",
+    "mrp": "238.12",
+    "rate": "181.42",
+    "tax_percent": "5.00",
+    "amount": "362.84"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 42,
+  "fields": {
+    "invoice": 19,
+    "description": "TELMIKIND AMH 10 TABS",
+    "hsn_sac": "30049079",
+    "quantity": "1.000",
+    "unit": "",
+    "mrp": "118.53",
+    "rate": "90.31",
+    "tax_percent": "5.00",
+    "amount": "90.31"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 43,
+  "fields": {
+    "invoice": 19,
+    "description": "URIKIND KM SACHET 5 GM",
+    "hsn_sac": "21069099",
+    "quantity": "2.000",
+    "unit": "",
+    "mrp": "37.00",
+    "rate": "28.19",
+    "tax_percent": "5.00",
+    "amount": "56.38"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 44,
+  "fields": {
+    "invoice": 19,
+    "description": "TRANCODOL DT 5MG 10 TABS",
+    "hsn_sac": "30049089",
+    "quantity": "3.000",
+    "unit": "",
+    "mrp": "38.08",
+    "rate": "29.01",
+    "tax_percent": "5.00",
+    "amount": "87.03"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 49,
+  "fields": {
+    "invoice": 26,
+    "description": "MONTICOPE TAB [6]",
+    "hsn_sac": "30049039",
+    "quantity": "5.000",
+    "unit": "TAB",
+    "mrp": "103.01",
+    "rate": "78.48",
+    "tax_percent": "5.00",
+    "amount": "392.40"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 50,
+  "fields": {
+    "invoice": 26,
+    "description": "CANDIFORCE 200 MG CAP [5]",
+    "hsn_sac": "30049029",
+    "quantity": "4.000",
+    "unit": "CAP",
+    "mrp": "236.25",
+    "rate": "180.00",
+    "tax_percent": "5.00",
+    "amount": "720.00"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 51,
+  "fields": {
+    "invoice": 26,
+    "description": "CANDIFORCE 100MG CAP [5]",
+    "hsn_sac": "30049029",
+    "quantity": "4.000",
+    "unit": "CAP",
+    "mrp": "137.91",
+    "rate": "105.08",
+    "tax_percent": "5.00",
+    "amount": "420.32"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 52,
+  "fields": {
+    "invoice": 26,
+    "description": "TELMIKIND-AMH TAB [3]",
+    "hsn_sac": "30049079",
+    "quantity": "3.000",
+    "unit": "TAB",
+    "mrp": "107.76",
+    "rate": "82.11",
+    "tax_percent": "5.00",
+    "amount": "246.33"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 53,
+  "fields": {
+    "invoice": 26,
+    "description": "LEVOCET M SYP [9]",
+    "hsn_sac": "30049039",
+    "quantity": "6.000",
+    "unit": "ML",
+    "mrp": "124.60",
+    "rate": "94.93",
+    "tax_percent": "5.00",
+    "amount": "569.58"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 54,
+  "fields": {
+    "invoice": 31,
+    "description": "RESPICURE - LS JUNIOR SYP",
+    "hsn_sac": "30049099",
+    "quantity": "5.000",
+    "unit": "60 ML",
+    "mrp": "106.97",
+    "rate": "81.50",
+    "tax_percent": "5.00",
+    "amount": "407.50"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 55,
+  "fields": {
+    "invoice": 31,
+    "description": "ROSULIP ASP 150",
+    "hsn_sac": "30049099",
+    "quantity": "2.000",
+    "unit": "15 CAP",
+    "mrp": "135.87",
+    "rate": "103.52",
+    "tax_percent": "5.00",
+    "amount": "207.04"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 59,
+  "fields": {
+    "invoice": 33,
+    "description": "SITAXA 100MG",
+    "hsn_sac": "300490",
+    "quantity": "1.000",
+    "unit": "",
+    "mrp": "258.55",
+    "rate": "196.99",
+    "tax_percent": "5.00",
+    "amount": "196.99"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 60,
+  "fields": {
+    "invoice": 33,
+    "description": "INDERAL 40 MG TABS",
+    "hsn_sac": "300420",
+    "quantity": "2.000",
+    "unit": "",
+    "mrp": "51.55",
+    "rate": "39.28",
+    "tax_percent": "5.00",
+    "amount": "78.56"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 64,
+  "fields": {
+    "invoice": 35,
+    "description": "ZAPORIL 100 MG TAB",
+    "hsn_sac": "30049099",
+    "quantity": "3.000",
+    "unit": "",
+    "mrp": "90.00",
+    "rate": "72.00",
+    "tax_percent": "5.00",
+    "amount": "216.00"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 65,
+  "fields": {
+    "invoice": 35,
+    "description": "TRIPRIDE 2 MG TAB",
+    "hsn_sac": "30049099",
+    "quantity": "1.000",
+    "unit": "",
+    "mrp": "331.80",
+    "rate": "252.80",
+    "tax_percent": "5.00",
+    "amount": "252.80"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 68,
+  "fields": {
+    "invoice": 38,
+    "description": "DENSITA TAB",
+    "hsn_sac": "30049",
+    "quantity": "2.000",
+    "unit": "",
+    "mrp": "158.44",
+    "rate": "120.72",
+    "tax_percent": "5.00",
+    "amount": "241.44"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 69,
+  "fields": {
+    "invoice": 38,
+    "description": "MET XL 25 MG TAB",
+    "hsn_sac": "300490",
+    "quantity": "2.000",
+    "unit": "",
+    "mrp": "90.71",
+    "rate": "69.11",
+    "tax_percent": "5.00",
+    "amount": "138.22"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 70,
+  "fields": {
+    "invoice": 38,
+    "description": "MYOSPAZ FORTE TAB",
+    "hsn_sac": "3004",
+    "quantity": "2.000",
+    "unit": "",
+    "mrp": "381.09",
+    "rate": "290.36",
+    "tax_percent": "5.00",
+    "amount": "580.72"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 71,
+  "fields": {
+    "invoice": 44,
+    "description": "ATARAX SR 50MG 15 TABS",
+    "hsn_sac": "30049099",
+    "quantity": "2.000",
+    "unit": "",
+    "mrp": "238.12",
+    "rate": "181.42",
+    "tax_percent": "5.00",
+    "amount": "362.84"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 72,
+  "fields": {
+    "invoice": 44,
+    "description": "TELMIKIND AMH 10 TABS",
+    "hsn_sac": "30049079",
+    "quantity": "1.000",
+    "unit": "",
+    "mrp": "118.53",
+    "rate": "90.31",
+    "tax_percent": "5.00",
+    "amount": "90.31"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 73,
+  "fields": {
+    "invoice": 44,
+    "description": "URIKIND KM SACHET 5 GM",
+    "hsn_sac": "21069099",
+    "quantity": "2.000",
+    "unit": "",
+    "mrp": "37.00",
+    "rate": "28.19",
+    "tax_percent": "5.00",
+    "amount": "56.38"
+  }
+},
+{
+  "model": "invoices.invoiceitem",
+  "pk": 74,
+  "fields": {
+    "invoice": 44,
+    "description": "TRANCODOL DT 5MG 10 TABS",
+    "hsn_sac": "30049089",
+    "quantity": "3.000",
+    "unit": "",
+    "mrp": "38.08",
+    "rate": "29.01",
+    "tax_percent": "5.00",
+    "amount": "87.03"
+  }
+}
+]

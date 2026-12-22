@@ -1,0 +1,100 @@
+{% extends 'base.html' %} {% block title %}Overview · SmartInvoice AI{% endblock %} {% block page_heading %}Overview{% endblock %} {% block content %}
+
+<div class="welcome-row">
+  <div>
+    <h2>Good work starts with clarity.</h2>
+    <p>Monitor your invoice processing workspace.</p>
+  </div>
+  <a class="btn btn-primary" href="{% url 'upload_invoice' %}">
+    ＋ Upload invoice
+  </a>
+</div>
+
+<div class="row g-3 mt-2">
+  <div class="col-md-3">
+    <div class="metric-card">
+      <span>Total invoices</span>
+      <strong>{{ invoice_count }}</strong>
+      <small>All uploaded documents</small>
+    </div>
+  </div>
+
+  <div class="col-md-3">
+    <div class="metric-card">
+      <span>Needs review</span>
+      <strong>{{ review_count }}</strong>
+      <small>Awaiting verification</small>
+    </div>
+  </div>
+
+  <div class="col-md-3">
+    <div class="metric-card">
+      <span>Approved</span>
+      <strong>{{ approved_count }}</strong>
+      <small>Reviewed invoices</small>
+    </div>
+  </div>
+
+  <div class="col-md-3">
+    <div class="metric-card">
+      <span>Total captured</span>
+      <strong>₹{{ total_spend|floatformat:2 }}</strong>
+      <small>Across your invoices</small>
+    </div>
+  </div>
+</div>
+
+<div class="panel mt-4">
+  <div class="panel-head">
+    <div>
+      <h5>Recent invoices</h5>
+      <p>Your latest uploaded documents</p>
+    </div>
+    <a href="{% url 'invoice_list' %}" class="text-link"> View all → </a>
+  </div>
+
+  <div class="table-responsive">
+    <table class="table align-middle">
+      <thead>
+        <tr>
+          <th>INVOICE</th>
+          <th>SUPPLIER</th>
+          <th>DATE</th>
+          <th>AMOUNT</th>
+          <th>STATUS</th>
+        </tr>
+      </thead>
+
+      <tbody>
+        {% for inv in recent_invoices %}
+        <tr>
+          <td>
+            <a class="table-link" href="{% url 'invoice_detail' inv.pk %}">
+              {{ inv.invoice_number|default:"Draft invoice" }}
+            </a>
+          </td>
+
+          <td>{{ inv.supplier_name|default:"—" }}</td>
+          <td>{{ inv.invoice_date|default:"—" }}</td>
+          <td>₹{{ inv.total_amount|floatformat:2 }}</td>
+
+          <td>
+            <span class="pill {{ inv.status }}">
+              {{ inv.get_status_display }}
+            </span>
+          </td>
+        </tr>
+
+        {% empty %}
+        <tr>
+          <td colspan="5" class="empty-state">
+            No invoices yet. Upload your first invoice to get started.
+          </td>
+        </tr>
+        {% endfor %}
+      </tbody>
+    </table>
+  </div>
+</div>
+
+{% endblock %}

@@ -1,0 +1,38 @@
+{% extends 'base.html' %} {% block page_heading %} Upload invoice {% endblock %}
+{% block content %}
+
+<div class="welcome-row">
+  <div>
+    <h2>Turn documents into structured data.</h2>
+    <p>Upload a clear invoice image to begin OCR extraction.</p>
+  </div>
+</div>
+
+<div class="panel upload-panel">
+  <div class="upload-icon">⇧</div>
+
+  <h4>Upload an invoice</h4>
+
+  <p class="muted">PNG, JPG or JPEG · Maximum 10 MB</p>
+
+  <form method="post" enctype="multipart/form-data">
+    {% csrf_token %}
+
+    <div class="mb-3">
+      {{ form.source_file }} {% if form.source_file.errors %}
+      <div class="text-danger small mt-2">{{ form.source_file.errors }}</div>
+      {% endif %}
+    </div>
+
+    <button type="submit" class="btn btn-primary mt-3">
+      Upload &amp; process
+    </button>
+  </form>
+
+  <div class="tip-box mt-4">
+    Tip: Use a straight, well-lit image. Blurry or folded invoices may need
+    manual correction.
+  </div>
+</div>
+
+{% endblock %}
